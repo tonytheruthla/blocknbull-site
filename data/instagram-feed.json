@@ -1,42 +1,49 @@
 {
-  "generated_at": "2026-08-01T17:20:03",
-  "handle": "@blocknbull",
-  "count": 5,
-  "posts": [
-    {
-      "date": "2026-08-01",
-      "pillar": "P1 Daily Block",
-      "caption": "August opened with both majors down over 3%.\n\nBitcoin fell to roughly $62,869 (-3.25%), Ethereum to about $1,865 (-3.18%), and total crypto market cap slipped to $2.25T. Fear & Greed held at 27 \u2014 unchanged from a week ago, still squarely in Fear territory.\n\nA few things worth knowing about today's move rather than reacting to it:\n\n\u2192 Polkadot and the XRP Ledger ecosystem were the standout gainers even as majors fell \u2014\u2026",
-      "image": "assets/feed/2026-08-01__daily_block_1_pullback.png",
-      "profile_url": "https://instagram.com/blocknbull"
-    },
-    {
-      "date": "2026-07-30",
-      "pillar": "P3 Weekly Read",
-      "caption": "The Fed stopped pretending cuts were coming.\n\nThree officials voted against holding rates this week \u2014 and all three wanted them higher. First unified triple dissent since September 2016.\n\nThen the projections moved up: end-2026 expectations went from 3.25\u20133.75% to 3.6\u20134.1%.\n\nHigher-for-longer isn't a risk scenario now. It's the base case.\n\nBut the flows are telling a different story. US spot Bitcoin ETFs just logged\u2026",
-      "image": "assets/feed/2026-07-30__carousel_1.png",
-      "profile_url": "https://instagram.com/blocknbull"
-    },
-    {
-      "date": "2026-07-29",
-      "pillar": "P5 Culture",
-      "caption": "The Fear & Greed Index is on every crypto headline. Almost nobody reads it correctly.\n\nIt's one number from 0 to 100, built from five weighted inputs:\n\n\u2192 Volatility \u2014 25%\n\u2192 Market momentum and volume \u2014 25%\n\u2192 Social media activity \u2014 15%\n\u2192 Bitcoin dominance \u2014 10%\n\u2192 Google Trends \u2014 10%\n\nRight now it reads 29. That's Fear.\n\n**Two things people get wrong:**\n\n**It's not a buy signal.** \"Be greedy when others are fearful\" i\u2026",
-      "image": "assets/feed/2026-07-29-chart-school__carousel_1.png",
-      "profile_url": "https://instagram.com/blocknbull"
-    },
-    {
-      "date": "2026-07-27",
-      "pillar": "P5 Culture",
-      "caption": "Five things people get wrong about Bitcoin \u2014 and none of them are stupid questions.\n\n\ud83d\udd34 \"They can just print more\" \u2192 Hard-capped at 21 million. That limit lives in the code every node runs. Changing it would require near-universal agreement from people voting to devalue their own holdings. The cap IS the product.\n\n\ud83d\udd34 \"You can reverse a transaction\" \u2192 Once confirmed, it's permanent. No support desk. No chargeback. Send\u2026",
-      "image": "assets/feed/2026-07-27-myth-busted__carousel_1.png",
-      "profile_url": "https://instagram.com/blocknbull"
-    },
-    {
-      "date": "2026-07-18",
-      "pillar": "P1 Daily Block",
-      "caption": "The most important crypto story this week isn't a price \u2014 it's a law.\n\nThe CLARITY Act is headed for a House vote. If it passes, the US finally gets an answer to the question that's haunted crypto for a decade: which tokens are securities, and which are commodities?\n\nWhy it matters:\n\u2192 Clear rules = institutions can finally build without guessing\n\u2192 Ends the SEC vs CFTC turf war over your portfolio\n\u2192 Historically, regu\u2026",
-      "image": "assets/feed/2026-07-18__daily_block_1_clarity_act.png",
-      "profile_url": "https://instagram.com/blocknbull"
-    }
-  ]
+ "generated_at": "2026-11-26T13:27:46",
+ "handle": "@blocknbull",
+ "count": 6,
+ "posts": [
+  {
+   "date": "2026-11-26",
+   "pillar": "Daily Block",
+   "caption": "US CORE INFLATION HIT 3.3%. BITCOIN FELT IT. 🚨\n\nBitcoin dropped to $57,211 before bouncing back above $60,000. ETF outflows remain heavy.",
+   "image": "assets/feed/2026-11-26__daily_block.jpg",
+   "profile_url": "https://instagram.com/blocknbull"
+  },
+  {
+   "date": "2026-11-25",
+   "pillar": "Daily Block",
+   "caption": "BITCOIN HOLDERS ARE TAKING THEIR BIGGEST LOSSES SINCE FTX. 🚨\n\n$801M left Bitcoin ETFs in two days, while newer buyers are taking losses too.",
+   "image": "assets/feed/2026-11-25__daily_block.jpg",
+   "profile_url": "https://instagram.com/blocknbull"
+  },
+  {
+   "date": "2026-11-24",
+   "pillar": "Daily Block",
+   "caption": "Nvidia jumped 32%. Bitcoin gave it all back.\n\nNvidia surged 32%, but $BTC lost $4,500 and Fear & Greed hit 11.",
+   "image": "assets/feed/2026-11-24__daily_block.jpg",
+   "profile_url": "https://instagram.com/blocknbull"
+  },
+  {
+   "date": "2026-11-23",
+   "pillar": "Daily Block",
+   "caption": "Bitcoin sold for about $17,000 on Kraken on Saturday, 70% below the real price. Kraken says the trades stand.\n\nIt happened on Kraken's Canadian dollar market, which is small and separate from its US dollar one. When that market ran out of buyers, automatic sell orders filled at whatever price was left. Bitcoin went from C$84,546 on Friday evening to C$24,250 by Saturday morning. More than 200 bitcoin changed hands…",
+   "image": "assets/feed/2026-11-23__daily_block.jpg",
+   "profile_url": "https://instagram.com/blocknbull"
+  },
+  {
+   "date": "2026-11-21",
+   "pillar": "Daily Block",
+   "caption": "Bitcoin crashed to $55,100 overnight, its lowest since 2024. By the afternoon it was back above $60,000.\n\nOn the way down, about $1.8 billion of borrowed-money bets were force-closed in 24 hours. $1.3 billion of those were bets on prices rising. Bitcoin is down 28% this quarter.\n\nStocks and gold fell too. The Nasdaq fell more than 4% on Friday to its lowest since April, and gold is at its lowest since September…",
+   "image": "assets/feed/2026-11-21__daily_block.jpg",
+   "profile_url": "https://instagram.com/blocknbull"
+  },
+  {
+   "date": "2026-11-18",
+   "pillar": "Daily Block",
+   "caption": "Hackers hid crypto-stealing code on 178 big websites, including HSBC, the BBC and Ledger.\n\nThey never broke into those sites. On Monday they got into Optimizely, a tool that websites use to test page designs, and the tool carried their code to every site using it. The code swapped any crypto wallet address on the page, or in text you copied, for the attacker's. It also copied card numbers typed into payment…",
+   "image": "assets/feed/2026-11-18__daily_block.jpg",
+   "profile_url": "https://instagram.com/blocknbull"
+  }
+ ]
 }
