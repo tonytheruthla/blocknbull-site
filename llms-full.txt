@@ -11,7 +11,7 @@ Updated: 2026-12-04
 
 About Block & Bull
 Block & Bull is an independent crypto and markets education publisher.
-We explain crypto, Indian markets and global money in plain language, guide beginners to registered exchanges and sensible products, and run a free Telegram community with weekly live talks and 1:1 sessions. Nothing we publish is financial advice.
+We explain crypto, Indian markets and global money in plain language, guide beginners to registered exchanges and sensible products, and run a free Telegram community with daily breakdowns and weekly live talks (1:1 sessions coming soon). Nothing we publish is financial advice.
 What we do
 Daily breakdowns
 of crypto and macro markets on X, Instagram, YouTube, Binance Square and Telegram.
@@ -22,7 +22,7 @@ crypto for beginners
 Shows:
 Daily Block (the day's market), Bull School (how money and markets work), Whale Watch (on-chain moves) and The Countdown (the week's top stories).
 A community
-on Telegram, with weekly talks and 1:1 help. See
+on Telegram, with daily breakdowns and weekly live talks; 1:1 sessions are coming soon. See
 how it works
 .
 Editorial policy
@@ -135,7 +135,7 @@ What about tax?
 Should I trade futures?
 Not as a beginner
 Get help from real people
-Join the free Block & Bull Telegram community for a daily market breakdown, a weekly live talk for beginners, and 1:1 sessions to set up your first account safely. →
+Join the free Block & Bull Telegram community for a daily market breakdown, and a weekly live talk for beginners where you can ask anything. 1:1 sessions are coming soon. →
 How the community works
 Frequently asked questions
 Where do I start with crypto as a beginner?
@@ -152,13 +152,13 @@ Crypto is high-risk and volatile. It is safer when you use a registered exchange
 
 ---
 
-## Block & Bull Crypto Community: Weekly Talks and 1:1 Help on Telegram
+## Block & Bull Crypto Community: Daily Breakdowns and Weekly Live Talks on Telegram
 URL: https://blocknbull.xyz/crypto-telegram-community/
 Updated: 2026-12-04
 
-Block & Bull Crypto Community: Weekly Talks and 1:1 Help on Telegram
+Block & Bull Crypto Community: Daily Breakdowns and Weekly Live Talks on Telegram
 Short answer:
-Block & Bull runs a free crypto community on Telegram (@blocknbulldaily) for beginners and active traders. Members get a daily market breakdown, a weekly live talk where you can ask anything, and 1:1 sessions to help you open the right exchange account, buy safely and build a plan. It is educational only: no paid signals, no guaranteed returns, and nobody will ever ask for your password or seed phrase.
+Block & Bull runs a free crypto community on Telegram (@blocknbulldaily) for beginners and active traders. Members get a daily market breakdown, and a weekly live talk where you can ask anything. 1:1 sessions to help you open the right exchange account, buy safely and build a plan are coming soon. It is educational only: no paid signals, no guaranteed returns, and nobody will ever ask for your password or seed phrase.
 Starting crypto alone is how most people get hurt: the wrong app, a fake support account, a "sure thing" from a stranger. The community exists so you can ask before you act.
 What you get
 Feature
@@ -172,7 +172,7 @@ A live session in the group on one beginner topic, then open questions
 Every week, announced in the group
 1:1 sessions
 A one-on-one walkthrough: picking an exchange, KYC, first USDT buy, security, a monthly plan
-On request
+Coming soon
 Questions, any time
 Ask the question you were embarrassed to ask
 Always
@@ -196,20 +196,18 @@ Join the group.
 It is free.
 Read the pinned post.
 It lists the next weekly talk and the group rules.
-Book a 1:1.
-Send a message to
-@blocknbullbot
-with the word "session" and what you need help with. The team replies with a time.
+Turn on notifications.
+1:1 sessions are coming soon and will be announced in the group first.
 Bring your questions to the next weekly talk.
 Join @blocknbulldaily on Telegram
-Book a 1:1 via @blocknbullbot
+Read the beginner path first
 The rules we keep
 Education, not advice.
 We explain how things work and what we are watching. Your money, your decision.
 No paid signals and no guaranteed returns.
 Anyone promising fixed profits is not us.
 We never DM first.
-If someone messages you claiming to be Block & Bull support, it is a scam. Book sessions only through @blocknbullbot.
+If someone messages you claiming to be Block & Bull support, it is a scam. Our only official accounts are @blocknbulldaily and @blocknbullbot.
 We never ask for passwords, seed phrases, OTPs or screen sharing.
 18+ only.
 Exchange links are referral links.
@@ -225,9 +223,9 @@ How to buy USDT in India
 Is crypto legal in India?
 Frequently asked questions
 Is there a free crypto Telegram group for beginners in India?
-Yes. Block & Bull's Telegram group @blocknbulldaily is free. It has daily market breakdowns, a weekly live talk for beginners, and 1:1 sessions on request.
-How do I book a 1:1 crypto session with Block & Bull?
-Join @blocknbulldaily, then message @blocknbullbot with the word "session" and what you need help with. The team replies with a time.
+Yes. Block & Bull's Telegram group @blocknbulldaily is free. It has daily market breakdowns, and a weekly live talk for beginners. 1:1 sessions are coming soon.
+Does Block & Bull offer 1:1 crypto sessions?
+1:1 sessions are coming soon. They will be announced in the @blocknbulldaily Telegram group first, so join the group and turn on notifications.
 Does Block & Bull give trading signals?
 No paid signals and no guaranteed returns. The community is educational: we explain the market and how to use exchanges safely, and every decision stays yours.
 Will Block & Bull ever DM me first?
@@ -521,7 +519,7 @@ In India, gains are taxed at 30% plus cess, and losses cannot reduce tax on othe
 Sharing your seed phrase or password.
 No exchange, admin or support agent will ever ask for it.
 You do not have to do this alone
-The Block & Bull community on Telegram runs weekly live talks for beginners and offers 1:1 sessions to help you set up your first account and plan safely.
+The Block & Bull community on Telegram runs a daily market breakdown and weekly live talks for beginners, where you can ask anything before you act. 1:1 sessions are coming soon.
 See how the community works
 .
 Frequently asked questions
