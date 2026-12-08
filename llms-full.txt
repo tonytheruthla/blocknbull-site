@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-04.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-08.
 
 
 ---
@@ -2968,7 +2968,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
@@ -2997,6 +2997,114 @@ For crypto readers: rate decisions move crypto too, through the same channel as 
 The one-line takeaway
 You cannot control what six people decide on Wednesday. You can know your own exposure before they decide it: check whether your home loan is repo-linked, know when your FD matures, and remember that the statement's language matters as much as the number.
 This is an explanation of how monetary policy works, not a prediction of the decision and not financial advice. We don't name buys. Not SEBI-registered. 18+.
+
+
+---
+
+## RBI Raises the Repo Rate to 6%: What It Does to Your EMI and FD (December 2026)
+URL: https://blocknbull.xyz/rbi-rate-hike-december-2026-emi-fd/
+Updated: 2026-12-08
+
+RBI Raises the Repo Rate to 6%: What It Does to Your EMI and FD (December 2026)
+Short answer:
+On 4 December 2026 the RBI raised the repo rate by 0.50% to 6.00%. It was the second hike in a row, made because retail inflation hit 6.1% in October. If your home loan is linked to the repo rate, your rate goes up by the full 0.50%, usually within days. On a ₹50 lakh, 20-year loan, that is about ₹1,595 more a month, or about 27 extra months if you keep the same EMI. Your existing fixed deposit does not change. New FD rates rise later, and only partly.
+In October we explained
+how a repo rate change reaches your money
+. This is that machine running, at double the speed.
+What exactly did the RBI decide?
+Before
+After 4 Dec 2026
+Repo rate
+5.50%
+6.00%
+Standing Deposit Facility
+5.25%
+5.75%
+Marginal Standing Facility / Bank Rate
+5.75%
+6.25%
+Stance
+Calibrated tightening
+Calibrated tightening
+Second hike in a row.
+October added 0.25% (5.25% to 5.50%). The rate is now 0.75% higher than two meetings ago.
+Not unanimous.
+Five of the six members of the Monetary Policy Committee voted for 0.50%. Dr Nagesh Kumar voted for a smaller 0.25%. Some early reports called it unanimous; the RBI's own resolution says 5 to 1.
+No promise either way.
+The RBI said the size and length of this tightening cycle "is unknown at this juncture and will depend on incoming data." The next meeting is 3 to 5 February 2027, and the minutes come out on 18 December.
+Why did the RBI raise rates?
+Inflation broke the ceiling.
+Retail (CPI) inflation rose from 5.5% in September to 6.1% in October. That is above the RBI's 6% upper tolerance level for the first time in two years.
+The rise is spreading.
+Food, mainly cereals and pulses, drove most of it, as El Niño hit farm output. But core inflation (prices excluding food and fuel) also climbed, to 4.5%.
+It won't fall fast.
+The RBI now expects inflation near or above 6% for the next three quarters: 6.3% this quarter and 6.1% next.
+The economy can take it.
+Growth is strong. GDP grew 7.9% in July to September, and the RBI raised its full-year forecast to 7.5% from 7.1%. That gave it room to fight inflation without fearing a slowdown.
+What happens to your home loan EMI?
+It depends on what your loan is linked to. Check your sanction letter or your bank app.
+Repo-linked loan (most new floating-rate home loans).
+Your rate is the repo rate plus a fixed spread. When the repo rate goes up 0.50%, your rate goes up 0.50%. Banks moved within hours:
+Bank of Baroda raised its repo-linked lending rate from 8.15% to 8.65%, effective 5 December (exchange filing).
+Indian Bank went from 8.20% to 8.70%.
+Bank of India went from 8.35% to 8.85%.
+MCLR-linked loan (many older loans).
+Your rate changes only on your bank's reset date, often every 6 or 12 months. The rise is coming, just later.
+Fixed-rate loan.
+Nothing changes during the fixed period.
+The EMI maths, worked out
+Our example: a ₹50 lakh home loan with 20 years left, going from 8.5% to 9.0%.
+At 8.5%
+At 9.0%
+Difference
+Monthly EMI
+₹43,391
+₹44,986
++₹1,595 a month
+Per year
++₹19,142
+If you keep the old EMI
+240 months
+about 267 months
+about 27 months longer
+Per ₹1 lakh borrowed, that's roughly ₹32 more a month. Many banks stretch the tenure by default instead of raising the EMI, so a higher rate can pass you by unnoticed. Ask your bank which it did.
+What happens to your fixed deposit?
+Your existing FD keeps the rate you booked
+until it matures. A repo hike doesn't touch it.
+New FD rates are set by each bank.
+They don't move automatically with the repo rate. Increases usually come later, are smaller, and apply to some tenures only.
+This is the uncomfortable part of a rate hike for ordinary savers.
+Loans reprice in hours. Deposits reprice in weeks.
+Banks earn the gap in between.
+What should you actually do?
+This is education, not advice. These are the checks that matter after any hike:
+Find out what your loan is linked to:
+repo, MCLR or fixed. It's on your sanction letter or in the loan section of your bank app.
+See whether your bank raised the EMI or stretched the tenure.
+A longer tenure means more total interest. Prepaying a little, if you can, cuts it back.
+Before booking a new FD, compare a few banks.
+Rates move unevenly after a hike. Some savers split money across tenures rather than locking it all in at once.
+Don't read the next move from this one.
+The RBI itself says it depends on the data.
+Frequently asked questions
+What is the repo rate after the December 2026 RBI policy?
+6.00%. The RBI raised it by 0.50% on 4 December 2026, from 5.50%. The Standing Deposit Facility rate is now 5.75%, and the Marginal Standing Facility rate and Bank Rate are 6.25%.
+Why did the RBI raise rates in December 2026?
+Retail inflation rose to 6.1% in October, above the RBI's 6% upper tolerance level for the first time in two years. Core inflation also rose to 4.5%. The RBI expects inflation near or above 6% for the next three quarters.
+How much will my home loan EMI increase?
+For a repo-linked ₹50 lakh loan with 20 years left, going from 8.5% to 9.0% raises the EMI by about ₹1,595 a month. That's roughly ₹32 a month per ₹1 lakh borrowed. If your bank keeps the EMI the same, the loan runs about 27 months longer instead.
+Will my FD rate go up after the repo rate hike?
+Your existing FD keeps its booked rate until maturity. Banks set new FD rates themselves. They usually raise them later and only for some tenures, so compare banks before booking.
+Was the RBI's December 2026 decision unanimous?
+No. The Monetary Policy Committee voted 5 to 1. Five members voted for a 0.50% hike, and Dr Nagesh Kumar voted for 0.25%.
+When is the next RBI policy meeting?
+3 to 5 February 2027. The minutes of the December meeting will be published on 18 December 2026.
+Sources
+Reserve Bank of India, Monetary Policy Statement 2026-27: Resolution of the Monetary Policy Committee, 2-4 December 2026 (Press Release 2026-2027/1638)
+PSU Connect, Bank of Baroda raises BRLLR by 50 bps to 8.65% from 5 December 2026 (exchange filing)
+Kotak Neo, "RBI's 50 bps repo rate hike to 6% may raise home loan EMIs faster than FD rates", 6 December 2026
+EMI figures: Block & Bull calculation using the standard EMI formula, 240 months
+Educational content only. Not financial or investment advice. Block & Bull is not registered with SEBI. Check your own loan terms with your lender.
 
 
 ---
