@@ -154,6 +154,164 @@ Crypto is high-risk and volatile. It is safer when you use a registered exchange
 
 ---
 
+## Crypto SIP in India: Does Auto-Invest Actually Work? (2026 Data)
+URL: https://blocknbull.xyz/crypto-sip-india/
+Updated: 2026-12-09
+
+Crypto SIP in India: Does Auto-Invest Actually Work? (2026 Data)
+Short answer:
+A crypto SIP (also called auto-invest or recurring buy) buys a fixed amount of crypto on a fixed date, so you never have to time the market. It does what it promises: it smooths out your entry price and protects you from putting everything in at a peak. It does not guarantee a profit. In our backtest of a monthly bitcoin SIP, the plan started at the November 2021 peak is up about 13% today. Plans started in 2024, 2025 or 2026 are down 31% to 42%, because bitcoin has fallen from its October 2025 high. In India you can run one on an FIU-IND-registered exchange such as Binance (SIP) or Bybit (Recurring Buy). Every sale is taxed at 30% plus cess.
+This guide shows the numbers, explains when a crypto SIP works and when it doesn't, and walks through setting one up.
+What a crypto SIP is
+You pick a coin, an amount and a schedule:
+daily, weekly, every two weeks or monthly.
+The exchange buys automatically
+at the market price on each date, from your balance.
+You buy more coins when prices are low and fewer when they are high.
+This is rupee-cost averaging, the same idea as a mutual fund SIP.
+The difference from a mutual fund SIP:
+a crypto SIP is not regulated by SEBI, there is no fund manager, and the asset can fall 50% or more.
+Does it work? Our backtest
+We tested a $100 monthly bitcoin SIP from seven different start dates. Prices are Kraken BTC/USD closes, sampled about every 30 days, up to 9 December 2026, when bitcoin was about $48,700. Fees and tax are not included.
+SIP started
+Months
+Invested
+Value today
+SIP return
+One lump sum on day one
+Jan 2020
+85
+$8,500
+$14,079
++65.6%
++505%
+Nov 2021 (old peak)
+63
+$6,300
+$7,103
++12.7%
+-24.4%
+Dec 2022 (bear bottom)
+50
+$5,000
+$4,919
+-1.6%
++183%
+Jan 2024
+37
+$3,700
+$2,431
+-34.3%
++8.3%
+Jan 2025
+24
+$2,400
+$1,405
+-41.5%
+-48.5%
+Oct 2025 (new peak)
+15
+$1,500
+$969
+-35.4%
+-60.5%
+Jan 2026
+12
+$1,200
+$828
+-31.0%
+-48.0%
+What the numbers say:
+A SIP protects you from the worst timing.
+Someone who started at the November 2021 peak is up about 13% with a SIP, but down 24% with a lump sum. Someone who started at the October 2025 peak is down 35% instead of 60%.
+A SIP loses to a lump sum when you happen to start at a bottom.
+From December 2022, the lump sum is up 183% while the SIP is roughly flat. Nobody knows in advance which start date they are in.
+A SIP can still be deeply negative.
+The plan started at the 2021 peak was down about 46% at its worst point (June 2022) before it recovered. Every plan started since January 2024 is underwater today.
+Time in the plan matters more than the schedule.
+Other studies find that daily, weekly and monthly SIPs end up within a few percent of each other. The start date and how long you stay in matter far more.
+Past performance does not predict future returns.
+How to start a crypto SIP in India, step by step
+Build your emergency fund first.
+A SIP only works if you never have to stop it and sell in a crash. Read
+why your emergency fund comes before crypto
+.
+Open an account on an FIU-IND-registered exchange.
+Binance and Bybit are both registered. Complete KYC with PAN and Aadhaar.
+Fund the account in USDT.
+Indian users usually buy USDT through P2P. See
+how to buy USDT in India
+, and
+is USDT safe?
+Choose the coins.
+Keep it to Bitcoin, or Bitcoin plus Ethereum. Avoid small coins in a SIP: averaging into a coin that goes to zero still loses everything.
+Set the plan.
+On Binance, use the SIP (Auto-Invest) product. On Bybit, use Recurring Buy. Pick an amount you could keep paying for three years even if prices halve, and pick a frequency (monthly is fine).
+Keep the balance topped up.
+Bybit ends a Recurring Buy plan if three purchases in a row fail for lack of funds.
+Don't touch it in a crash.
+Stopping or selling after a 40% fall is how a SIP turns into a loss. Review once a quarter, not once a day.
+Track every buy for tax.
+Each SIP purchase is a separate lot with its own cost. Download your history every financial year.
+Open an account on a registered exchange
+Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Open a Bybit account
+Open a Binance account
+Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
+Telegram community
+.
+What it costs
+Binance SIP (India):
+Binance relaunched its SIP for Indian users on 1 December 2026. It says there is no commission, the minimum is $0.10 (about ₹9), and plans can run daily, weekly, bi-weekly or monthly.
+Bybit Recurring Buy:
+setting up a plan is free, but normal trading fees apply to each purchase. It runs daily, weekly, bi-weekly or monthly.
+The hidden cost is the USDT price.
+If you fund the SIP through P2P, you pay a little above the official dollar rate.
+Indian rupee apps:
+several Indian exchanges offer crypto SIPs from about ₹100. Check that the app is FIU-IND registered before you use it.
+How a crypto SIP is taxed in India
+Buying does not trigger tax.
+Tax applies when you sell, swap or spend the crypto.
+Gains:
+taxed at 30% plus 4% cess, worked out on the cost of the lots you sell.
+TDS:
+1% on transfers above ₹10,000 in a financial year (₹50,000 for specified persons).
+Losses:
+cannot be set off against other income or against gains on other coins. A SIP that is down 30% gives you no tax benefit.
+Full detail is in our
+crypto tax guide
+. This is general information, not tax advice.
+When a crypto SIP is a bad idea
+You will need the money within three years.
+You don't have an emergency fund, or you carry credit-card debt.
+You would stop the SIP the first time it is down 30%.
+You want to SIP into small coins or meme coins.
+Frequently asked questions
+Is there a SIP for crypto in India?
+Yes. Binance relaunched a crypto SIP for Indian users on 1 December 2026, and Bybit offers Recurring Buy. Several Indian exchanges also offer crypto SIPs. Use only FIU-IND-registered platforms.
+Does a crypto SIP guarantee profit?
+No. In our backtest, a monthly bitcoin SIP started at any point since January 2024 is down 31% to 42% as of December 2026. A SIP reduces timing risk; it does not remove price risk.
+Is a crypto SIP better than a lump sum?
+It depends on when you start, which nobody knows in advance. A SIP did much better than a lump sum from the 2021 and 2025 peaks, and much worse from the 2022 bottom.
+What is the minimum amount for a crypto SIP?
+Binance says its India SIP starts at $0.10 (about ₹9). Several Indian apps start at about ₹100. A practical amount is one you can keep paying for years, even in a crash.
+Should I SIP daily, weekly or monthly?
+It makes little difference to returns over several years. Monthly is simplest, and it matches most people's salary date.
+How is a crypto SIP taxed in India?
+Buying is not taxed. When you sell, the gain is taxed at 30% plus 4% cess, 1% TDS applies above the yearly threshold, and losses cannot be offset.
+Which coins should I SIP into?
+Most beginners keep a crypto SIP to Bitcoin, or Bitcoin plus Ethereum. Averaging into a small coin does not protect you if the coin fails.
+Not financial advice. Crypto is high risk; never invest money you cannot afford to lose.
+Sources
+Kraken public market data, BTC/USD 15-day candles, 2020 to 9 Dec 2026 (backtest prices; our own calculation).
+Binance press release via IndianWeb2, "Binance Launches Revamped SIP Product for Indian Investors", 1 Dec 2026.
+Bybit Help Center, "Introduction to Recurring Buy on Bybit".
+BTC Intel and CoinGlass analyses of daily, weekly and monthly DCA frequency, as cited in published DCA backtests.
+Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
+
+
+---
+
 ## Block & Bull Crypto Community: Daily Breakdowns and Weekly Live Talks on Telegram
 URL: https://blocknbull.xyz/crypto-telegram-community/
 Updated: 2026-12-04
@@ -348,7 +506,7 @@ Yes, if you sell USDT for more than you paid, the gain is taxed at 30% plus cess
 
 ## How to Invest in Crypto in India: A Simple Plan (2026)
 URL: https://blocknbull.xyz/how-to-invest-in-crypto-india/
-Updated: 2026-12-04
+Updated: 2026-12-09
 
 How to Invest in Crypto in India: A Simple Plan (2026)
 Short answer:
@@ -389,7 +547,9 @@ how to buy USDT in India
 Buy your core split.
 For example, 70% BTC and 30% ETH. Use limit orders or the simple "buy" screen; avoid futures.
 Repeat every month on the same date.
-This is rupee-cost averaging, the crypto version of a SIP. Some exchanges can automate it (Binance calls it Auto-Invest; Bybit offers a DCA bot). Check availability in your region.
+This is rupee-cost averaging, the crypto version of a SIP. Exchanges can automate it: Binance relaunched its SIP for Indian users on 1 December 2026, and Bybit offers Recurring Buy. See our
+crypto SIP guide and backtest
+.
 Decide when you will rebalance.
 Once or twice a year, bring your crypto back to its target share. Our
 rebalancing explainer
@@ -434,7 +594,7 @@ Open an account on an FIU-IND-registered exchange such as Bybit or Binance, comp
 How much should I invest in crypto?
 Only after you have an emergency fund, and usually no more than 1% to 5% of your investable savings to start. Invest only what you can afford to lose completely.
 Can I do a SIP in crypto?
-There is no mutual-fund-style SIP for crypto, but you can do the same thing by buying a fixed amount every month. Some exchanges automate this with recurring-buy tools such as Binance Auto-Invest or a DCA bot on Bybit.
+Yes. Binance relaunched a crypto SIP for Indian users on 1 December 2026, and Bybit offers Recurring Buy. A crypto SIP buys a fixed amount on a schedule, but unlike a mutual fund SIP it is not regulated by SEBI and can still lose money.
 Is crypto a good long-term investment?
 Nobody can promise that. Bitcoin has grown over the long run but has also fallen more than 70% several times. Treat crypto as a small, high-risk part of a portfolio, not the core of it.
 What is the safest crypto to invest in?
@@ -780,7 +940,7 @@ DICGC deposit insurance limit: https://www.dicgc.org.in/
 
 ## Where to Invest in Crypto: The Right Platform and Products (2026)
 URL: https://blocknbull.xyz/where-to-invest-in-crypto/
-Updated: 2026-12-04
+Updated: 2026-12-09
 
 Where to Invest in Crypto: The Right Platform and Products (2026)
 Short answer:
@@ -866,7 +1026,9 @@ how to buy USDT in India
 Spot buy your core
 , mostly Bitcoin with some Ethereum.
 Set a monthly recurring buy
-for the same split.
+for the same split. Our
+crypto SIP backtest
+shows what to expect.
 Park spare USDT in flexible savings
 if you want a small yield, and only on the exchange you already use.
 Move long-term holdings to your own wallet
