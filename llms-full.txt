@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-08.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-09.
 
 
 ---
@@ -63,7 +63,7 @@ We never DM first and never ask for passwords, seed phrases or OTPs.
 
 ## Crypto for Beginners in India: Start Here (2026 Guide)
 URL: https://blocknbull.xyz/crypto-for-beginners/
-Updated: 2026-12-04
+Updated: 2026-12-09
 
 Crypto for Beginners in India: Start Here (2026 Guide)
 Short answer:
@@ -90,6 +90,8 @@ Avoid the blocked ones.
 →
 Exchanges blocked in India
 Make your first buy.
+→
+What is USDT and is it safe?
 →
 How to buy USDT in India
 or
@@ -238,12 +240,14 @@ No. Members join from many countries. Exchange guidance differs by country: Indi
 
 ## How to Buy USDT in India With UPI: Step by Step (2026)
 URL: https://blocknbull.xyz/how-to-buy-usdt-india/
-Updated: 2026-12-04
+Updated: 2026-12-09
 
 How to Buy USDT in India With UPI: Step by Step (2026)
 Short answer:
 The easiest way to buy USDT in India is through P2P on an FIU-IND-registered exchange like Bybit or Binance. Complete KYC with your PAN and Aadhaar, open the P2P market, pick a verified seller, pay by UPI or IMPS, and the USDT lands in your account once the seller confirms. Expect to pay a little above the official dollar rate. Any gain when you later sell is taxed at 30% plus cess.
-USDT (Tether) is a stablecoin built to stay at about 1 US dollar. Most people in India buy it for one of three reasons: as the starting currency for buying other coins, to park money between trades without leaving the exchange, or to hold something dollar-linked. This guide covers the safe route, step by step.
+USDT (Tether) is a stablecoin built to stay at about 1 US dollar. If you are unsure whether to hold it at all, read
+what USDT is and how safe it is
+first. Most people in India buy it for one of three reasons: as the starting currency for buying other coins, to park money between trades without leaving the exchange, or to hold something dollar-linked. This guide covers the safe route, step by step.
 The two ways to buy USDT with rupees
 Route
 How it works
@@ -636,6 +640,140 @@ Ministry of Finance, PMLA notification bringing VDA service providers under the 
 Ministry of Finance answer to Lok Sabha Unstarred Question No. 5805, 30 March 2026 (54 registered providers as of 9 March 2026)
 FIU-IND orders: Binance penalty (19 June 2024), Bybit penalty (31 January 2025)
 Press Information Bureau release on 15 offshore platforms, 9 September 2026
+
+
+---
+
+## What Is USDT and Is It Safe? A Plain Guide for Indians (2026)
+URL: https://blocknbull.xyz/what-is-usdt-is-it-safe/
+Updated: 2026-12-09
+
+What Is USDT and Is It Safe? A Plain Guide for Indians (2026)
+Short answer:
+USDT (Tether) is a stablecoin: a crypto token built to stay at 1 US dollar. It is backed by reserves that Tether says are worth more than the USDT in circulation, mostly US Treasury bills. It is the most-used stablecoin in the world, but it is not risk-free. A private company issues it and can freeze it, and S&P rates its ability to hold the peg at 5, its weakest score. Hold it on an FIU-IND-registered exchange, use it as a parking spot rather than a savings account, and keep only what you need.
+This guide explains what USDT is, what backs it, the four real risks, and how to hold it safely from India.
+What USDT is, in plain words
+One USDT aims to equal one US dollar.
+Its price barely moves, which is why traders use it to park money between trades.
+Tether, a private company, issues it.
+When someone deposits dollars with Tether, it creates new USDT. When they redeem, it destroys them.
+It runs on many blockchains.
+The same USDT exists on Tron (TRC-20), BNB Chain (BEP-20), Ethereum (ERC-20) and others. Sending on the wrong network can lose your funds.
+In India it is a Virtual Digital Asset.
+That means the same 30% tax and 1% TDS rules as any other crypto.
+What backs USDT (latest numbers)
+Tether's Q3 2026 reserve report, checked by the accounting firm BDO as of 30 September 2026, showed:
+Item
+Amount
+Total reserve assets
+$191.45 billion
+USDT and other liabilities
+$183.50 billion
+Excess reserves (the cushion)
+$7.95 billion
+US Treasury bills
+$122.84 billion
+Cash and cash equivalents
+$139.58 billion (about 73%)
+Precious metals, mostly gold
+$19.08 billion
+Bitcoin
+$8.37 billion
+Secured loans
+$14.18 billion
+In August 2026, KPMG completed the first full audit of Tether's 2025 financial statements and gave an unqualified (clean) opinion. A quarterly attestation is a snapshot on one day. An audit checks the whole year's books.
+Is USDT safe? The four real risks
+1. Issuer risk
+USDT is only as good as Tether's ability to pay out dollars on demand. About a quarter of the reserves are in things that can fall in price: gold, bitcoin, loans and shares. S&P Global cut USDT to 5 ("weak") on its stablecoin stability scale in November 2025. It said the riskier assets and the gaps in disclosure meant the cushion might not absorb a big bitcoin drop. Tether disputed that view. The S&P score measures the peg, and it is not a credit rating.
+2. Peg risk
+USDT has slipped below $1 before. During the Terra collapse in May 2022 it briefly traded as low as about $0.95 to $0.97 on some exchanges. Tether paid out more than $10 billion of redemptions within days, and the peg came back. A short dip like that hurts most if you are forced to sell at that moment.
+3. Freeze risk
+Tether can freeze USDT at any address. It uses this power against hacks and crime. After the Binance hack in October 2026, it froze more than 1.567 billion USDT. The same power means your USDT could be frozen if it is linked to stolen funds, even if you received it innocently, for example from a P2P trade.
+4. Platform risk
+Most beginners hold USDT on an exchange, so the exchange's safety matters as much as Tether's. In India, use only FIU-IND-registered exchanges, and turn on 2FA and withdrawal whitelists.
+How to hold USDT safely, step by step
+Buy only on an FIU-IND-registered exchange.
+Bybit and Binance both serve Indian users through P2P. Our
+USDT buying guide
+walks through it.
+Use verified P2P sellers.
+Pick merchants with hundreds of orders and a completion rate above 95%. This cuts the risk of receiving USDT linked to fraud.
+Turn on 2FA and a withdrawal whitelist.
+Use an authenticator app, not SMS, and allow withdrawals only to addresses you have saved.
+Match the network every time.
+If you send on TRC-20, the receiving side must be TRC-20 too. Send a small test amount to any new address first.
+Keep only what you need.
+USDT is a parking spot for the next trade, not a savings account. Money you need in the next six months belongs in a bank.
+Split large amounts.
+For bigger sums, consider holding some in a self-custody wallet you control. Our
+beginner guide
+explains wallets.
+Track every trade for tax.
+Selling USDT for more rupees than you paid is a taxable gain. Keep every order ID.
+Open an account on a registered exchange
+Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Open a Bybit account
+Open a Binance account
+Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
+Telegram community
+.
+USDT vs keeping rupees in the bank
+USDT
+Rupees in a bank
+Value
+Tracks the US dollar
+Tracks the rupee
+Protection
+No deposit insurance
+DICGC covers up to ₹5 lakh per bank
+Who backs it
+A private company's reserves
+A licensed bank, regulated by the RBI
+Can it be frozen?
+Yes, by Tether
+Only by court or agency order
+Tax on gains
+30% + 4% cess, 1% TDS
+Interest taxed at your slab rate
+USDT is useful for moving between coins quickly. It is not a replacement for an emergency fund. Read
+why your emergency fund comes before crypto
+.
+How USDT is taxed in India
+Gains:
+taxed at 30% plus 4% cess. Example: you buy USDT at ₹88 and sell at ₹91, so the ₹3 gain on each USDT is taxed.
+TDS:
+1% on transfers above ₹10,000 in a financial year (₹50,000 for specified persons).
+Losses:
+cannot be set off against other income.
+2026:
+these rules carried into the Income-tax Act 2025 from 1 April 2026, and Budget 2026 kept them unchanged.
+Full detail is in our
+crypto tax guide
+. This is general information, not tax advice.
+Frequently asked questions
+What is USDT?
+USDT, or Tether, is a stablecoin designed to stay at 1 US dollar. It is issued by the private company Tether and backed by reserves, mostly US Treasury bills.
+Is USDT safe to hold?
+It is the most-used stablecoin, but it carries issuer, peg, freeze and platform risk. S&P rates its peg stability at 5, its weakest score. Hold only what you need, on a registered exchange, with 2FA on.
+What backs USDT?
+Tether reported $191.45 billion in reserves against $183.50 billion of liabilities on 30 September 2026. About 73% was cash and cash equivalents, mostly US Treasury bills. The rest included gold, bitcoin and secured loans.
+Has USDT ever lost its dollar peg?
+Yes, briefly. In May 2022, during the Terra collapse, it traded as low as about $0.95 on some exchanges before recovering within days, after Tether paid out more than $10 billion of redemptions.
+Can Tether freeze my USDT?
+Yes. Tether can freeze USDT at any address, and it does so after hacks and fraud. It froze more than 1.567 billion USDT after the Binance hack in October 2026.
+Is USDT legal in India?
+Yes. USDT is a Virtual Digital Asset, which is legal to buy, hold and sell in India through FIU-IND-registered exchanges. Gains are taxed at 30% plus cess.
+Is USDT better than keeping money in a bank?
+No, not for savings. Bank deposits have DICGC insurance up to ₹5 lakh and earn interest. USDT has no insurance and is best used as a short-term parking spot between crypto trades.
+Not financial advice. Crypto is high risk; never invest money you cannot afford to lose.
+Sources
+Bitcoin.com News, "Tether Reports $1.5B Q3 Profit as Total Reserves Reach $191.5B", 30 Oct 2026 (BDO attestation figures; 1.567B USDT freeze).
+Tether, Q3 2026 attestation announcement: https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/
+Bitcoin.com News, "KPMG Completes Full Audit of Tether's 2025 Financial Statements", 13 Aug 2026.
+The Block, "Tether's USDT stability score cut to 'weak' level as S&P says reserves can't absorb bitcoin drop", Nov 2025.
+Fortune, "Tether investors pull $10 billion after TerraUSD collapse", 23 May 2022.
+Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
+DICGC deposit insurance limit: https://www.dicgc.org.in/
 
 
 ---
@@ -2968,7 +3106,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
