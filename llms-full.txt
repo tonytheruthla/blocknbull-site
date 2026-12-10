@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-09.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-10.
 
 
 ---
@@ -63,7 +63,7 @@ We never DM first and never ask for passwords, seed phrases or OTPs.
 
 ## Crypto for Beginners in India: Start Here (2026 Guide)
 URL: https://blocknbull.xyz/crypto-for-beginners/
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 Crypto for Beginners in India: Start Here (2026 Guide)
 Short answer:
@@ -79,6 +79,8 @@ Emergency fund before crypto
 Learn the first moves.
 What to buy first, how to secure your account, and the mistakes to skip. →
 How to start crypto
+and
+hot vs cold wallets
 Pick an exchange.
 →
 Bybit vs Binance for India
@@ -396,6 +398,132 @@ No. Members join from many countries. Exchange guidance differs by country: Indi
 
 ---
 
+## Hot vs Cold Wallet: Where Should Indians Keep Their Crypto? (2026)
+URL: https://blocknbull.xyz/hot-vs-cold-wallet-india/
+Updated: 2026-12-10
+
+Hot vs Cold Wallet: Where Should Indians Keep Their Crypto? (2026)
+Short answer:
+A hot wallet is connected to the internet: an exchange account or a phone wallet app. It is convenient, but it is exposed to hackers. A cold wallet keeps your keys offline, usually on a hardware device, so it is much harder to steal from. Most Indian beginners should use both. Keep a small trading balance on an FIU-IND-registered exchange (a hot wallet). Move long-term holdings you can't afford to lose to a cold wallet once they grow past what you would be comfortable losing in a hack. Never share your 12 or 24 recovery words with anyone.
+This guide explains the difference, the real hacks behind it, and how to set up both safely from India.
+Hot vs cold wallet: the difference
+Hot wallet
+Cold wallet
+What it is
+Exchange account, or a phone or browser wallet app
+Hardware device or paper backup that keeps keys offline
+Connected to the internet?
+Yes
+No (only plugged in briefly to sign)
+Who holds the keys?
+The exchange (custodial) or you (app wallet)
+You
+Best for
+Trading, P2P, small balances
+Long-term holdings
+Main risk
+Hacks, exchange failure, frozen withdrawals
+Losing your recovery words, buying a tampered device
+Cost
+Free
+Costs money to buy a device
+Custodial vs self-custody:
+on an exchange, the exchange holds the keys and you hold a claim on it. In your own wallet, you hold the keys, and nobody can freeze your withdrawals, but nobody can recover them for you either.
+Why it matters: the hacks
+Almost every big crypto theft hits something that is online.
+When
+Exchange
+Lost
+What happened
+Jul 2024
+WazirX (India)
+about $230 million
+A multisig wallet was compromised. WazirX halted withdrawals; this was nearly half its reserves
+Feb 2025
+Bybit
+about $1.5 billion
+Attackers tricked signers of an offline (cold) wallet through hacked signing software. The FBI blamed North Korea
+Jul 2025
+CoinDCX (India)
+about $44 million
+An internal hot wallet was drained after a server breach. CoinDCX covered the loss
+Oct 2026
+Binance
+about $6.3 billion
+Hot wallets were drained across several blockchains, the largest crypto theft on record. Binance said it would cover losses from company funds
+Two lessons:
+Exchanges can and do get hacked.
+Some cover the loss (CoinDCX, Binance). Others pass the pain to users: WazirX users waited a long time and went through a court process.
+Cold is safer, not perfect.
+Bybit's loss came from a cold wallet whose signers were tricked. For you, the equivalent is someone tricking you into signing or revealing your recovery words.
+How to set up hot and cold storage, step by step
+Use an FIU-IND-registered exchange for buying.
+Bybit and Binance are both registered. Turn on 2FA with an authenticator app, not SMS.
+Turn on the exchange's withdrawal whitelist.
+That way withdrawals can only go to addresses you saved earlier.
+Decide your cold threshold.
+A simple rule: once your holdings pass an amount you would hate to lose in an exchange hack, move the extra to a cold wallet.
+Buy a hardware wallet only from the maker's official store or an authorised seller.
+Never buy a used or "pre-set-up" device. If a device arrives with recovery words already filled in, it is a scam.
+Write the recovery words on paper or metal, offline.
+No photos, no cloud notes, no WhatsApp to yourself. Store two copies in different safe places.
+Send a small test amount first.
+Withdraw a small amount from the exchange to your new cold wallet address, on the right network, and confirm it arrives.
+Then move the rest.
+Check the first and last characters of the address on the device screen before you confirm.
+Keep only your trading money on the exchange.
+Top it up from the cold wallet when you need it.
+Open an account on a registered exchange
+Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Open a Bybit account
+Open a Binance account
+Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
+Telegram community
+.
+Common mistakes Indians make
+Sharing recovery words with "support".
+No exchange, wallet maker or Telegram admin will ever ask for them. Anyone who asks is a scammer.
+Screenshots of the recovery phrase.
+Phones get hacked, backed up to the cloud and lost.
+Leaving everything on one exchange
+because moving feels hard.
+Wrong network.
+Sending USDT on TRC-20 to a BEP-20 address can lose it. See
+how to buy USDT in India
+for the network rules.
+Buying hardware wallets from marketplaces or resellers.
+Tampered devices are a known scam.
+Does a cold wallet change your tax?
+No. Moving crypto between your own wallets is not a sale, so it is not taxed. Tax applies when you sell, swap or spend: 30% plus 4% cess on gains, and 1% TDS above ₹10,000 a year. Keep records of every transfer, so you can show the coins are still yours. See our
+crypto tax guide
+.
+Frequently asked questions
+What is the difference between a hot and a cold wallet?
+A hot wallet is connected to the internet, like an exchange account or a phone wallet app. A cold wallet keeps your private keys offline, usually on a hardware device, which makes it much harder to hack.
+Is it safe to keep crypto on an Indian exchange?
+It is convenient but not risk-free. WazirX lost about $230 million in 2024, and CoinDCX lost about $44 million from a hot wallet in 2025. Keep only your trading balance on an exchange, and use FIU-IND-registered platforms.
+Do I need a hardware wallet as a beginner?
+Not on day one. Start small on a registered exchange with 2FA. Once your holdings grow past what you would be comfortable losing in an exchange hack, a hardware wallet is worth it.
+What happens if I lose my recovery phrase?
+If you lose the device and the recovery phrase, the crypto is gone forever. Nobody can reset it. That is why you write it down offline and keep two copies.
+Can a cold wallet be hacked?
+It is much harder, but not impossible. Most cold-wallet losses come from people being tricked into revealing their recovery words or signing a bad transaction, or from tampered devices bought from unofficial sellers.
+Is moving crypto to my own wallet taxable in India?
+No. Moving between your own wallets is not a sale. Tax applies when you sell, swap or spend.
+Should I keep USDT in a cold wallet?
+You can, on the right network, but remember Tether can freeze USDT at any address. Read
+is USDT safe?
+Not financial advice. Crypto is high risk; never invest money you cannot afford to lose.
+Sources
+TechCrunch, "WazirX halts withdrawals after losing $230 million, nearly half its reserves", 18 Jul 2024.
+FBI public service announcement on the Bybit theft, Feb 2025 (via BleepingComputer).
+Business Standard and The Block, "CoinDCX hit by cyberattack, $44 million drained", Jul 2025.
+Cointelegraph, "Recap: How Binance's record $6.3B hack unfolded", 30 Oct 2026.
+Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
+
+
+---
+
 ## How to Buy USDT in India With UPI: Step by Step (2026)
 URL: https://blocknbull.xyz/how-to-buy-usdt-india/
 Updated: 2026-12-09
@@ -607,7 +735,7 @@ Yes. Gains are taxed at a flat 30% plus 4% cess when you sell, swap or spend cry
 
 ## How to Start Crypto as a Beginner: 8 Steps (2026)
 URL: https://blocknbull.xyz/how-to-start-crypto/
-Updated: 2026-12-04
+Updated: 2026-12-10
 
 How to Start Crypto as a Beginner: 8 Steps (2026)
 Short answer:
@@ -634,7 +762,9 @@ helps you pick.
 Sign up and complete KYC.
 You need your PAN, Aadhaar and a selfie. It is free and takes minutes to a day.
 Lock down the account.
-Turn on an authenticator-app 2FA (not SMS), set an anti-phishing code, and add a withdrawal whitelist if offered.
+Turn on an authenticator-app 2FA (not SMS), set an anti-phishing code, and add a withdrawal whitelist if offered. As your holdings grow, move long-term coins off the exchange: see
+hot vs cold wallets
+.
 Fund it with a small amount.
 In India, buy USDT via P2P with UPI. Our
 how to buy USDT guide
@@ -2701,7 +2831,7 @@ Stock Market LIVE, September 9 — Business Standard
 
 ## Is Binance Safe? Binance India Review (2026)
 URL: https://blocknbull.xyz/is-binance-safe-review/
-Updated: 2026-08-03
+Updated: 2026-12-10
 
 Is Binance Safe? Binance India Review (2026)
 Short answer:
@@ -2712,7 +2842,7 @@ That status followed a rocky patch. In January 2024, FIU-IND ordered Binance and
 One distinction worth understanding:
 FIU-IND registration is an anti-money-laundering compliance status, not a product approval from SEBI or the RBI. Binance is legally permitted to operate and subject to India's AML reporting rules — it is not bank-regulated, and user funds are not protected the way a bank deposit is.
 Has Binance actually been hacked?
-Not recently at the core-custody level — but 2026 brought a different kind of incident worth knowing about.
+Yes. In October 2026 Binance suffered the largest crypto theft on record, and earlier in 2026 a separate account-security incident. Both are below, with the older history.
 The historical record:
 -
 May 2019:
@@ -2723,6 +2853,9 @@ A cross-chain bridge exploit on BNB Chain resulted in roughly $570 million in lo
 -
 November 2023:
 Binance reached a $4.3 billion settlement with US authorities (DOJ, FinCEN, OFAC, CFTC) over Bank Secrecy Act and sanctions-compliance failures. This was a legal and compliance settlement, not a theft of user funds — founder Changpeng Zhao stepped down and later pleaded guilty to related charges.
+-
+October 2026:
+Hackers stole about $6.3 billion from Binance hot wallets across several blockchains, the largest crypto theft on record. Binance paused withdrawals, said it had set aside more than $6.34 billion in company funds to cover losses, and reported replenishing 90% of the stolen assets within two days. TRM Labs attributed the attack to North Korea's TraderTraitor group; Binance has not confirmed the attackers' identity.
 What's new in 2026:
 a data breach exposed roughly 420,000 user credentials via infostealer malware. Binance has attributed this to compromised individual user devices rather than a breach of its own platform infrastructure — a meaningfully different risk category from a custody hack, but still a real incident affecting real account security.
 The honest framing:
@@ -2797,11 +2930,11 @@ The same rules that apply to any crypto trading in India apply on Binance: a fla
 Not tax advice. Consult a CA who has filed Schedule VDA before.
 Frequently asked questions
 Is Binance safe to use in 2026?
-Binance is FIU-IND registered and legal to use in India. Its own exchange custody hasn't been breached since 2019, but 2026 brought a 420,000-account credential-stuffing incident (attributed to compromised user devices, not the platform) and the exchange carries a 2023 US regulatory settlement in its history. Weigh the custody track record against the compliance and account-security incidents together.
+Binance is FIU-IND registered and legal to use in India. Its own exchange hot wallets lost about $6.3 billion in an October 2026 hack, which Binance said it would cover from company funds, and 2026 also brought a 420,000-account credential-stuffing incident (attributed to compromised user devices, not the platform) and the exchange carries a 2023 US regulatory settlement in its history. Weigh the custody track record against the compliance and account-security incidents together.
 Is Binance legal in India?
 Yes. Binance is registered with FIU-IND as a Registered Reporting Entity, after paying a ₹188.2 million (~$2.25M) penalty for PMLA violations and being briefly blocked in India in early 2024.
 Was Binance hacked?
-Binance's own exchange custody hasn't suffered a major breach since a $40M hot-wallet theft in 2019 (fully reimbursed via SAFU). In 2026, a separate credential-stuffing incident exposed roughly 420,000 user accounts via malware on individual devices — not a breach of Binance's core systems.
+Binance's own exchange hot wallets were hacked for about $6.3 billion in October 2026, the largest crypto theft on record; Binance said it would cover losses from company funds. Before that, a $40M hot-wallet theft in 2019 was fully reimbursed via SAFU. In 2026, a separate credential-stuffing incident exposed roughly 420,000 user accounts via malware on individual devices — not a breach of Binance's core systems.
 Can I deposit INR directly on Binance?
 No. Binance does not support direct INR deposits to a spot wallet. Indian users fund accounts via P2P trading using UPI, IMPS, or bank transfer against a matched seller — the same limitation Bybit has.
 What are Binance's trading fees?
@@ -3268,7 +3401,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
