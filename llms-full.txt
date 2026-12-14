@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-10.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-14.
 
 
 ---
@@ -526,7 +526,7 @@ Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
 
 ## How to Buy USDT in India With UPI: Step by Step (2026)
 URL: https://blocknbull.xyz/how-to-buy-usdt-india/
-Updated: 2026-12-09
+Updated: 2026-12-14
 
 How to Buy USDT in India With UPI: Step by Step (2026)
 Short answer:
@@ -580,7 +580,9 @@ This matters most when you later
 sell
 USDT for rupees: check your bank app, not a screenshot.
 Avoid third-party payments.
-Pay only from your own account and only to the name in the order. Money from a stranger's account is how bank freezes start.
+Pay only from your own account and only to the name in the order. Money from a stranger's account is how bank freezes start. When you later sell, read
+how to withdraw crypto to your bank without a freeze
+.
 Start small.
 Do a ₹500 to ₹1,000 test order first to learn the flow.
 Keep records.
@@ -1194,6 +1196,108 @@ Should beginners use crypto futures?
 No. Futures use leverage, so small price moves can wipe out your position. Most beginners should avoid them for at least the first six months.
 Is it safe to keep crypto on an exchange?
 It is convenient for small amounts on a registered, large exchange, but exchanges can be hacked or frozen. For larger long-term holdings, many investors move coins to a personal wallet they control.
+
+
+---
+
+## How to Withdraw Crypto to Your Bank Account in India (Without a Freeze)
+URL: https://blocknbull.xyz/withdraw-crypto-to-bank-india/
+Updated: 2026-12-14
+
+How to Withdraw Crypto to Your Bank Account in India (Without a Freeze)
+Short answer:
+To withdraw crypto to your bank account in India, sell it on an FIU-IND-registered exchange, either for INR you withdraw to your own bank, or through the exchange's P2P market. If you sell through P2P (person to person), the buyer's rupees land straight in your bank, outside the exchange. That is where the main risk sits: if those rupees came from a scam, police can freeze your account even though your own trade was genuine. Use a separate bank account for crypto, only accept money from a buyer whose name matches their P2P account, and save every record. Expect 1% TDS on the sale and 30% tax on any profit.
+This guide covers the routes, the tax, the bank-freeze problem and what to do if it happens to you.
+The two ways to cash out
+Exchange INR withdrawal
+P2P sale
+How it works
+Sell crypto for INR on the exchange, withdraw INR to your bank
+Sell to another person; they pay you by UPI or bank transfer
+Where the rupees come from
+The exchange
+A stranger's bank account
+Freeze risk
+Lower
+Higher: you can receive scam money without knowing
+What to check
+The exchange is FIU-IND-registered and your bank name matches your KYC name
+The buyer's name, account age and payment method
+Which route you get depends on the exchange.
+Some Indian exchanges let you sell for INR and withdraw straight to your bank. Bybit and Binance do not take or pay out rupees directly for Indian users; they route you through P2P, with the crypto held in escrow until the trade completes. So for most people P2P is the cash-out route, which is why the rest of this guide focuses on doing it safely.
+How a clean P2P trade still freezes your bank account
+The pattern reported again and again in 2026:
+A scammer steals money from a victim through a phishing link or fake investment scheme.
+The victim files a complaint on the National Cybercrime Reporting Portal.
+Police trace the stolen rupees through UPI and bank transfers.
+If those rupees reached your account as payment for your USDT, your bank gets a freeze instruction, often from a cyber cell in another state.
+Your trade can be completely genuine. The rupees carried a history you could not see. The risk is highest for whoever receives rupees, which in a P2P sale is the seller.
+Lien vs full freeze
+Lien
+Full freeze
+What is blocked
+Only the disputed amount
+The whole account
+Can you use the rest?
+Yes
+No: UPI stops, EMIs can bounce, salary is stuck
+Reported freezes have been triggered by amounts as small as ₹600 to ₹1,700. In early 2025 the Delhi High Court flagged an account holding about ₹93 crore that was frozen over a disputed ₹200. There is no fixed length: some freezes lift in days, others run for months.
+The cash-out habit, step by step
+Use an FIU-IND-registered exchange.
+Bybit and Binance are both registered. Turn on 2FA with an authenticator app. Use the exchange's P2P market, never a deal arranged off the platform, so the crypto stays in escrow.
+Keep a separate bank account just for crypto.
+Never use your salary or EMI account. Keep only what you need in it.
+Match names.
+Only accept payment from a buyer whose bank name matches the name on their P2P account. Refuse third-party payments.
+Skip risky buyers.
+Avoid brand-new P2P accounts, unusually high offers and anyone rushing you.
+Save every record.
+Order ID, chat, UPI reference, buyer details and withdrawal confirmations.
+Withdraw only to your own account.
+The bank account name should match your exchange KYC name exactly.
+Keep tax records.
+The 1% TDS is deducted on the sale; keep the statements for your income tax return.
+Tax when you cash out
+30% tax
+on profit from crypto (Section 115BBH), with no deduction except the cost of buying.
+1% TDS
+on the sale (Section 194S).
+Losses cannot be set off against other income.
+These rates were unchanged in Budget 2026. Read our full guide:
+crypto tax in India
+.
+If your account is already frozen
+Get it in writing.
+Ask the bank for the complaint acknowledgement number, the disputed amount, and which cyber cell sent the instruction.
+Ask for a lien, not a full freeze.
+Request that only the disputed amount is held so you can use the rest of your account.
+Send your records to the investigating officer:
+order ID, chat, UPI reference and on-chain transaction, to show the trade was genuine.
+Follow up with the bank's nodal officer.
+Talk to a lawyer.
+Courts have pushed back on police freezes: the Kerala High Court (June 2025) held that freezing an account needs a Magistrate's order under Section 107 of the BNSS, and the Delhi High Court (January 2026) unfroze about ₹80.1 lakh, calling a freeze on someone who is neither accused nor a suspect arbitrary.
+This is general information, not legal advice.
+Frequently asked questions
+How do I withdraw crypto to my bank account in India?
+Sell on an FIU-IND-registered exchange. Some Indian exchanges pay INR straight to your bank; on Bybit and Binance you sell through the P2P market, where the buyer pays your bank directly. P2P carries a higher risk of a bank freeze, so use a separate account and match the buyer's name.
+Can my bank account be frozen for selling USDT?
+Yes, even if your trade was genuine. If rupees linked to a cybercrime complaint pass through your account, a cyber cell can instruct your bank to freeze it.
+What is the difference between a lien and a freeze?
+A lien locks only the disputed amount and leaves the rest usable. A full freeze blocks the whole account, including UPI and incoming salary.
+Is P2P crypto trading illegal in India?
+No. Buying and selling crypto is legal in India, though it is not legal tender. The freeze risk comes from tainted money, not from the trade being illegal.
+How much tax do I pay when I cash out crypto?
+1% TDS is deducted on the sale, and profit is taxed at 30%. Losses cannot be set off against other income.
+How long does a P2P bank freeze last?
+There is no fixed period. Some freezes lift within days once you share documents; others take months.
+Should I use a separate bank account for crypto?
+Yes. A separate account limits the damage if a freeze happens, so your salary and EMIs keep working.
+Not financial or legal advice. Crypto is high risk; never invest money you cannot afford to lose.
+Sources
+The Crypto Times, "Bank Freezes and P2P Crypto Risk in India: How Accounts Get Frozen and How to Lower Your Exposure", 21 Sep 2026, updated 1 Oct 2026.
+Kerala High Court, Headstar Global Pvt. Ltd. v. State of Kerala, 2 Jun 2025 (via LiveLaw).
+Delhi High Court, Malabar Gold and Diamond Ltd. v. Union of India, 16 Jan 2026 (via SCC Online).
+Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
 
 
 ---
@@ -3401,7 +3505,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-10
+Updated: 2026-12-14
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
