@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-14.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-15.
 
 
 ---
@@ -2848,6 +2848,114 @@ KoinX — Schedule VDA filing guide
 
 ---
 
+## India's Inflation Hit 6.17%: Is Your FD Still Beating It? (December 2026)
+URL: https://blocknbull.xyz/india-inflation-november-2026-fd-real-return/
+Updated: 2026-12-15
+
+India's Inflation Hit 6.17%: Is Your FD Still Beating It? (December 2026)
+Short answer:
+India's retail inflation was 6.17% in November 2026, the second month in a row above the RBI's 6% upper limit. Food inflation was 9.04%, led by onions, up 117.87% in a year. SBI raised its one-year FD rate to 6.50% on 15 December. Before tax, that is only about 0.33% above inflation. In the 30% tax slab, ₹1 lakh earns about ₹6,500 in a year and you keep about ₹4,550, while the same things would cost about ₹6,170 more if prices keep rising at this pace. Your real return, after tax and inflation, is negative.
+Last week we explained
+what the RBI's hike to 6% does to your EMI and FD
+. This is the other half: what inflation does to the money you save.
+What did the November inflation data show?
+November 2026
+October 2026
+Retail inflation (CPI, all India)
+6.17%
+6.09%
+Food inflation (CFPI)
+9.04%
+8.94%
+Rural inflation
+6.74%
+Urban inflation
+5.46%
+Source: Ministry of Statistics (MoSPI) press release, 14 December 2026. Figures are provisional, on the new 2024 base.
+Above the RBI's limit again.
+The RBI aims to keep inflation between 2% and 6%. October was the first reading above 6% in two years; November is the second.
+Food is the driver.
+Onion prices rose 117.87% from a year earlier, garlic 65.84%, lemon 42.48%. Some vegetables fell: tomato −19.23%, potato −16.73%.
+Some states run hotter.
+Karnataka had the highest inflation among large states at 7.84%, then Tamil Nadu at 7.41%.
+Next data:
+December inflation is due on 12 January 2027. The RBI's next rate decision is on 3 to 5 February 2027.
+What does SBI's FD pay now?
+SBI raised rates on some tenures from 15 December 2026, for deposits below ₹3 crore:
+Tenure
+General
+Senior citizens
+91 to 179 days
+5.20%
+5.70%
+1 year to under 2 years
+6.50%
+(was 6.25%)
+7.00%
+2 years to under 3 years
+6.65% (was 6.40%)
+7.15%
+3 years to under 5 years
+6.30%
+6.80%
+Your existing FD keeps the rate it was booked at. Only new deposits get the new rates. Several other banks, including Bank of Baroda and Canara Bank, also raised some FD rates after the RBI's 4 December hike.
+Is your FD beating inflation? The ₹1 lakh maths
+A one-year FD of ₹1 lakh at 6.50%, using simple annual figures:
+Amount
+Interest earned
+about ₹6,500
+Tax at 30% slab
+about ₹1,950
+Interest you keep
+about ₹4,550
+Extra cost of the same things if prices rise 6.17%
+about ₹6,170
+Gap in buying power
+about −₹1,620
+This is your
+real return
+: interest after tax, minus inflation. Here it is about 4.55% − 6.17% = −1.62%. The number in your account goes up, but it buys less.
+Three things change the exact figure:
+Your tax slab.
+At a lower slab you keep more. With no tax due, 6.50% is slightly above 6.17%.
+Compounding.
+SBI compounds quarterly, so the interest is a little higher than the simple figure.
+Future inflation.
+This uses November's rate. Nobody knows next year's. If inflation falls, the gap narrows.
+What should you actually do?
+Work out your own real return.
+Take your FD rate, cut it by your tax slab, and subtract the latest inflation figure.
+Don't break an existing FD in a panic.
+Premature withdrawal usually carries a penalty, and your booked rate may be higher than today's.
+Keep your emergency fund safe and reachable
+even if its real return is negative. Its job is to be there, not to grow. See
+why an emergency fund comes first
+.
+Understand any alternative before you move money.
+Higher-return assets, from equity funds to crypto, carry risks an FD does not. Not beating inflation in an FD is not a reason to take a risk you don't understand.
+Frequently asked questions
+What was India's inflation in November 2026?
+Retail inflation was 6.17% (provisional), up from 6.09% in October. Food inflation was 9.04%.
+Is 6.17% inflation high for India?
+It is above the RBI's 2% to 6% tolerance band for the second month in a row. October was the first reading above 6% in two years.
+What is SBI's FD rate in December 2026?
+From 15 December 2026, SBI pays 6.50% for one year to under two years (7.00% for senior citizens) and 6.65% for two to under three years, on deposits below ₹3 crore.
+Does my FD beat inflation?
+Before tax, a 6.50% FD is only about 0.33% above 6.17% inflation. In the 30% tax slab, you keep about 4.55%, which is below inflation, so your real return is negative.
+What is real return?
+Your return after tax, minus inflation. It tells you whether your money buys more or less than before.
+Will the RBI raise rates again in February?
+Nobody knows. The RBI said the size and length of its tightening cycle depend on incoming data. The next decision is on 3 to 5 February 2027.
+Not financial advice. This is general information; your returns depend on your tax slab, tenure and bank.
+Sources
+Ministry of Statistics and Programme Implementation, via PIB, "Press release of Consumer Price Index on base 2024=100 for November, 2026", 14 Dec 2026.
+IndexBox summary of the MoSPI release (item and state figures), 14 Dec 2026.
+Upstox, "SBI hikes FD rates by up to 30 bps", 15 Dec 2026 (SBI rate card, source sbi.bank.in).
+RBI Monetary Policy Statement, 4 Dec 2026 (next meeting dates, guidance).
+
+
+---
+
 ## Six IPOs in One Day: What India's Biggest Primary Rush Since 1996 Actually Tells You
 URL: https://blocknbull.xyz/india-ipo-rush-ofs/
 Updated: 2026-09-10
@@ -3505,7 +3613,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-14
+Updated: 2026-12-15
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
