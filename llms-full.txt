@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-15.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-17.
 
 
 ---
@@ -50,8 +50,9 @@ Where we show our own trade results, they are our past, closed positions. They a
 Contact
 X:
 @blocknbull
-Telegram community:
-@blocknbulldaily
+Telegram channel:
+@blocknbull
+(discussion group: @blocknbull)
 Instagram:
 @blocknbull
 YouTube:
@@ -320,7 +321,9 @@ Updated: 2026-12-04
 
 Block & Bull Crypto Community: Daily Breakdowns and Weekly Live Talks on Telegram
 Short answer:
-Block & Bull runs a free crypto community on Telegram (@blocknbulldaily) for beginners and active traders. Members get a daily market breakdown, and a weekly live talk where you can ask anything. 1:1 sessions to help you open the right exchange account, buy safely and build a plan are coming soon. It is educational only: no paid signals, no guaranteed returns, and nobody will ever ask for your password or seed phrase.
+Block & Bull runs a free crypto community on Telegram for beginners and active traders. The public channel,
+@blocknbull
+, carries a daily market breakdown, Chart School lessons and our trade receipts, wins and losses. Every post has a comment thread in our discussion group, where you can ask anything, and there is a weekly live talk. 1:1 sessions to help you open the right exchange account, buy safely and build a plan are coming soon. It is educational only: no paid signals, no guaranteed returns, and nobody will ever ask for your password or seed phrase.
 Starting crypto alone is how most people get hurt: the wrong app, a fake support account, a "sure thing" from a stranger. The community exists so you can ask before you act.
 What you get
 Feature
@@ -329,9 +332,12 @@ How often
 Daily market breakdown
 What moved, why, and what it means, in plain language
 Every day
+Chart School
+Short animated lessons on reading charts: candles, trend lines, Fibonacci, risk
+Every week
 Weekly live talk
-A live session in the group on one beginner topic, then open questions
-Every week, announced in the group
+A live session on one beginner topic, then open questions
+Every week, announced in the channel
 1:1 sessions
 A one-on-one walkthrough: picking an exchange, KYC, first USDT buy, security, a monthly plan
 Coming soon
@@ -352,16 +358,17 @@ Spotting scams before they reach you
 How to join, step by step
 Open Telegram
 and search for
-@blocknbulldaily
+@blocknbull
 , or tap the button below.
-Join the group.
+Join the channel.
 It is free.
 Read the pinned post.
-It lists the next weekly talk and the group rules.
+It explains what lands in the channel and when.
+Ask in the comments.
+Tap "Leave a comment" under any post to ask a question; it opens our discussion group.
 Turn on notifications.
-1:1 sessions are coming soon and will be announced in the group first.
-Bring your questions to the next weekly talk.
-Join @blocknbulldaily on Telegram
+1:1 sessions are coming soon and will be announced in the channel first.
+Join @blocknbull on Telegram
 Read the beginner path first
 The rules we keep
 Education, not advice.
@@ -369,7 +376,7 @@ We explain how things work and what we are watching. Your money, your decision.
 No paid signals and no guaranteed returns.
 Anyone promising fixed profits is not us.
 We never DM first.
-If someone messages you claiming to be Block & Bull support, it is a scam. Our only official accounts are @blocknbulldaily and @blocknbullbot.
+If someone messages you claiming to be Block & Bull support, it is a scam. Our only official Telegram accounts are the channel @blocknbull, its discussion group @blocknbulldaily, and @blocknbullbot.
 We never ask for passwords, seed phrases, OTPs or screen sharing.
 18+ only.
 Exchange links are referral links.
@@ -385,9 +392,9 @@ How to buy USDT in India
 Is crypto legal in India?
 Frequently asked questions
 Is there a free crypto Telegram group for beginners in India?
-Yes. Block & Bull's Telegram group @blocknbulldaily is free. It has daily market breakdowns, and a weekly live talk for beginners. 1:1 sessions are coming soon.
+Yes. Block & Bull's Telegram channel @blocknbull is free. It has daily market breakdowns, Chart School lessons and a weekly live talk for beginners, and you can ask questions in the comments under every post. 1:1 sessions are coming soon.
 Does Block & Bull offer 1:1 crypto sessions?
-1:1 sessions are coming soon. They will be announced in the @blocknbulldaily Telegram group first, so join the group and turn on notifications.
+1:1 sessions are coming soon. They will be announced in the @blocknbull Telegram channel first, so join the channel and turn on notifications.
 Does Block & Bull give trading signals?
 No paid signals and no guaranteed returns. The community is educational: we explain the market and how to use exchanges safely, and every decision stays yours.
 Will Block & Bull ever DM me first?
@@ -3613,7 +3620,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-15
+Updated: 2026-12-17
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi

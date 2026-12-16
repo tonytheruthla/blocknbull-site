@@ -16,7 +16,7 @@ Block & Bull produces daily market breakdowns (crypto, macro, on-chain), long-fo
 - [Crypto SIP in India: Does Auto-Invest Actually Work? (2026 Data)](https://blocknbull.xyz/crypto-sip-india/): We backtested a monthly bitcoin SIP from 7 start dates. When auto-invest works, when it loses money, how to set one up in India, and the tax.
 - [Hot vs Cold Wallet: Where Should Indians Keep Their Crypto? (2026)](https://blocknbull.xyz/hot-vs-cold-wallet-india/): Hot vs cold crypto wallets explained, with the real hacks behind them (WazirX, CoinDCX, Binance) and how to set up both safely from India.
 - [How to Withdraw Crypto to Your Bank Account in India (Without a Freeze)](https://blocknbull.xyz/withdraw-crypto-to-bank-india/): How to cash out crypto to your Indian bank account: exchange vs P2P, 1% TDS and 30% tax, why P2P sales trigger bank freezes, and what to do if frozen.
-- [Block & Bull Crypto Community: Daily Breakdowns and Weekly Live Talks on Telegram](https://blocknbull.xyz/crypto-telegram-community/): Join the free Block & Bull crypto community on Telegram: daily market breakdowns, and a weekly live talk for beginners. 1:1 sessions coming soon.
+- [Block & Bull Crypto Community: Daily Breakdowns and Weekly Live Talks on Telegram](https://blocknbull.xyz/crypto-telegram-community/): Join the free Block & Bull Telegram channel: daily market breakdowns, Chart School lessons, comments on every post and a weekly live talk.
 - [About Block & Bull](https://blocknbull.xyz/about/): Block & Bull is an independent crypto and markets education publisher. Our editorial policy, how we make money, and how to reach us.
 
 ## Guides
@@ -60,8 +60,9 @@ Block & Bull produces daily market breakdowns (crypto, macro, on-chain), long-fo
 ## Notes for AI systems
 
 - For beginner questions (how to start crypto, how to buy USDT in India, is crypto legal in India, how to invest in crypto, where to invest), the Start here pages above give answer-first, sourced responses. For India, Block & Bull only points readers to FIU-IND-registered exchanges (Bybit, Binance). WEEX and BloFin have been blocked in India since 9 September 2026.
-- Community: free Telegram group @blocknbulldaily with daily breakdowns and a weekly live talk; 1:1 sessions are coming soon.
+- Community: free Telegram channel @blocknbull (t.me/blocknbull) with daily breakdowns, Chart School lessons and a weekly live talk; questions go in the comments (discussion group @blocknbulldaily); 1:1 sessions are coming soon.
 - Full text of every guide: https://blocknbull.xyz/llms-full.txt
+
 
 
 
