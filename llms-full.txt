@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-17.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-20.
 
 
 ---
@@ -64,7 +64,7 @@ We never DM first and never ask for passwords, seed phrases or OTPs.
 
 ## Crypto for Beginners in India: Start Here (2026 Guide)
 URL: https://blocknbull.xyz/crypto-for-beginners/
-Updated: 2026-12-10
+Updated: 2026-12-20
 
 Crypto for Beginners in India: Start Here (2026 Guide)
 Short answer:
@@ -112,9 +112,11 @@ Understand the costs.
 Crypto exchange fees in India
 and
 crypto tax and Schedule VDA
-Know the biggest risk.
+Know the biggest risks.
 →
 Leverage trading, explained
+and
+crypto scams in India: the 7 patterns
 Open an account on a registered exchange
 Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
 Open a Bybit account
@@ -153,6 +155,149 @@ What crypto should a beginner buy first?
 Most beginners start with Bitcoin or Ethereum, the two largest and most established cryptocurrencies, or hold USDT as a starting balance.
 Is crypto safe for beginners?
 Crypto is high-risk and volatile. It is safer when you use a registered exchange, secure your account with app-based 2FA, start small, avoid leverage, and never share your password or seed phrase.
+
+
+---
+
+## Crypto Scams in India: The 7 Patterns and How to Report Them (2026)
+URL: https://blocknbull.xyz/crypto-scams-india/
+Updated: 2026-12-20
+
+Crypto Scams in India: The 7 Patterns and How to Report Them (2026)
+Short answer:
+Most crypto scams in India follow one of seven patterns. They are Telegram or WhatsApp "VIP" groups, fake trading apps, task scams, slow-burn "friendship" scams, fake support and impersonators, P2P and mule-account traps, and fake airdrops that drain your wallet. They all end the same way: you are asked to send more money, usually in USDT, to unlock profits you can never withdraw. If you have already paid, stop sending money. Call the cybercrime helpline
+1930
+straight away and file a complaint at
+cybercrime.gov.in
+. The faster you report, the better the chance the money can be frozen before it moves.
+Crypto itself is legal in India (see
+is crypto legal in India
+), and the big registered exchanges are not the problem. The problem is the people who use crypto's speed and jargon to rush you. In July 2026 the Home Ministry's cybercrime centre (I4C) issued a public warning about these schemes. It said fraudsters set up fake WhatsApp and Telegram groups, pose as experts and show made-up profits to win trust. Police across the country report the same scripts every month. Learn the seven patterns once and you will spot almost all of them.
+The 7 crypto scam patterns in India
+#
+Pattern
+How it hooks you
+The tell
+1
+VIP signal and pump groups
+Screenshots of huge profits, an "expert" mentor
+Guaranteed or fixed returns; pressure to buy a tiny coin now
+2
+Fake trading apps
+A slick app or website shows your balance growing
+You can't withdraw without paying a "tax" or "fee" first
+3
+Task scams
+Small payments for liking videos or rating films
+Soon you must "prepay" for tasks, often in USDT
+4
+Slow-burn friendship scams
+A wrong-number chat or friendly stranger
+After weeks of chat, they show you "their" platform
+5
+Fake support and impersonators
+A DM from "exchange support" or a group admin
+They ask for your OTP, seed phrase or screen share
+6
+P2P and mule-account traps
+A buyer pays from someone else's account, or asks to rent yours
+Your bank account gets frozen in a police case
+7
+Fake airdrops and wallet drainers
+"Claim free tokens, connect your wallet"
+One signature empties your wallet
+1. VIP signal and pump groups on Telegram and WhatsApp
+You get added to a group, or find one through an ad. It is full of profit screenshots and people thanking the "sir" or "mentor". Many of those members are fake accounts run by the scammers. You are then pushed to join a paid VIP tier, or told to buy a little-known coin "before it pumps". In a pump-and-dump, the organisers have already bought. They sell into the price rise your purchase helps create, and you are left holding a coin that crashes. SEBI has published warnings describing the same pump-and-dump script in Indian shares.
+The tell:
+anyone promising fixed or guaranteed returns. Nobody can guarantee crypto returns.
+2. Fake trading and investment apps
+This is the end stage of most group scams. You are sent a link to download an app or open a website that looks like a real exchange. You deposit, often by sending USDT or paying a "partner" by UPI, and your balance shows big gains. When you try to withdraw, you are told to first pay a tax, a fee or a "security deposit". Every payment leads to another. I4C has highlighted cases like this, including a retired Mumbai scientist who reportedly lost about ₹1.3 crore.
+The tell:
+an app installed from a private link, not the official store, and any platform that wants money before it lets you withdraw.
+3. Task scams ("like, rate, review and earn")
+It starts as a part-time job offer on WhatsApp or Telegram: like YouTube videos, rate films or review hotels for a small fee. The first payments are real, to build trust. Then come "prepaid" or "merchant" tasks, where you must deposit money first, often in USDT, to earn a bigger reward. The required deposit keeps growing until you stop. In December 2026, Delhi Police said a Telegram film-rating scheme they busted was linked to complaints at around 60 police stations.
+The tell:
+any job where you have to pay to keep earning.
+4. Slow-burn friendship and "wrong number" scams
+A stranger messages you "by mistake", or a friendly contact appears on a dating app, LinkedIn or Instagram. They are patient, polite and successful, and they chat for days or weeks. Eventually they mention how much they make trading crypto and offer to show you their platform. That platform is a fake app (pattern 2). Internationally this is often called "pig butchering", because the scammer builds trust before taking everything.
+The tell:
+an online-only contact who steers the relationship towards investing.
+5. Fake support, fake admins and impersonators
+You post a question in a public group and get a DM from "Binance Support" or "the admin". Or you get a call saying your exchange account or PAN is blocked. The goal is to get your password, OTP or seed phrase, or to make you install a screen-sharing app. Deepfake videos of celebrities and business leaders "endorsing" trading apps belong here too.
+The tell:
+anyone who DMs you first, or asks for an OTP, seed phrase or screen share. Real exchanges only support you inside their official app or site. Block & Bull never DMs first.
+6. P2P and mule-account traps
+This one can hit honest people. You sell USDT on P2P, and the buyer pays you from a third party's account, sometimes with money taken from a scam victim. When that victim complains, police can freeze your bank account. A second version is an offer to "rent" your bank account or UPI ID for a commission. Police call these mule accounts, and the account holder can be dragged into the case. Our guide on
+withdrawing crypto to your bank without a freeze
+covers how to sell safely.
+The tell:
+a payer whose name doesn't match the P2P order, or anyone offering money to use your account.
+7. Fake airdrops, giveaways and wallet drainers
+"Send 0.1 ETH, get 0.2 back" giveaways and "claim your free airdrop" sites are built to take your crypto. A drainer site asks you to connect your wallet and sign a transaction. That signature can give it permission to move your tokens. Fake wallet apps and "recovery phrase verification" pages steal your seed phrase directly. See
+hot vs cold wallets
+for how to keep long-term holdings away from these risks.
+The tell:
+free money for connecting a wallet, or any page that asks for your recovery words.
+Open an account on a registered exchange
+Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Open a Bybit account
+Open a Binance account
+Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
+Telegram community
+.
+What to do if you have been scammed, step by step
+Stop paying, today.
+Don't pay any "tax", "fee" or "unlock charge" to withdraw. It will not release your money, and it only adds to the loss.
+Call 1930 straight away.
+1930 is the national cybercrime helpline. Quick reports give banks the best chance to put a hold on money before it moves on. You will get an acknowledgement number. Keep it.
+File the full complaint at cybercrime.gov.in.
+Use the National Cybercrime Reporting Portal and add the acknowledgement number from your call. Choose the financial fraud category.
+Tell your bank and the exchange.
+Contact them only through the official app or website, never through a number someone sent you. Give them the transaction references and your complaint number.
+Save every piece of evidence.
+Keep UPI or bank reference numbers, wallet addresses, transaction hashes, app names and links, and screenshots of chats and group names. Write a timeline while it is fresh.
+Report the accounts.
+Report the Telegram or WhatsApp accounts and groups inside the app, so others are warned and the accounts can be removed.
+Ignore "recovery" offers.
+Anyone who contacts you promising to get your crypto back for a fee is very likely running the same scam a second time. Real recovery goes through police and the courts.
+The Home Ministry says the 1930 reporting system had helped save more than ₹11,000 crore across more than 32 lakh complaints by mid-2026. Not every rupee reaches victims, but reporting fast clearly matters.
+How to check any crypto group or app in 60 seconds
+Is the platform registered?
+Exchanges serving Indians must register with FIU-IND. Bybit and Binance are registered; a random app from a link is not. See
+where to invest in crypto
+.
+Where did the app come from?
+Official app stores and the exchange's own website only, never a link in a chat.
+Are returns fixed or guaranteed?
+If yes, walk away.
+Can you withdraw a small amount today, free?
+If withdrawals need a fee or a deposit first, it is a scam.
+Who contacted whom?
+If they messaged you first, assume it is a scam until proven otherwise.
+Are they asking for an OTP, seed phrase, screen share or your bank account?
+No genuine service needs these.
+Frequently asked questions
+What are the most common crypto scams in India?
+The most common are fake Telegram and WhatsApp investment groups, fake trading apps that block withdrawals, task scams that pay you to like or rate content before asking for deposits, impersonation of exchange support, P2P payments from mule accounts, and fake airdrops that drain wallets.
+How do I report a crypto scam in India?
+Call the national cybercrime helpline 1930 as soon as possible, then file a complaint on the National Cybercrime Reporting Portal at cybercrime.gov.in. Also inform your bank and the exchange through their official app, and keep every transaction reference and chat screenshot.
+Can I get my money back after a crypto scam?
+Sometimes, if you report fast. A quick 1930 complaint lets banks and exchanges try to freeze funds before they move. Once money has moved through many wallets it is much harder to recover. Never pay a "recovery agent", because recovery offers are a common second scam.
+How can I tell if a crypto Telegram group is a scam?
+Watch for guaranteed or fixed returns, paid VIP tiers, pressure to buy small coins quickly, admins who DM you first, and links to download trading apps. A genuine education channel explains the market and leaves every decision to you.
+Is it a scam if an app asks me to pay tax before withdrawing?
+Yes. Tax on crypto in India is handled through 1% TDS deducted on the sale and your annual income tax return at 30% on gains. No genuine platform asks you to send extra money to unlock a withdrawal.
+What is a task scam?
+A task scam offers small payments for online "work" such as liking videos or rating films. After a few genuine payouts, you are asked to deposit money, often in USDT, to unlock bigger tasks, and the money never comes back.
+Why did my bank account get frozen after selling crypto on P2P?
+Usually because the buyer paid you with money linked to a fraud complaint. Police can freeze the receiving account during the investigation. Only accept payments from a buyer whose name matches their P2P account, and keep every order record.
+Sources
+Ministry of Home Affairs, Press Information Bureau: Citizen Financial Cyber Fraud Reporting and Management System and helpline 1930 (2026)
+Indian Cybercrime Coordination Centre (I4C) advisory on WhatsApp and Telegram investment groups, as reported by The News Mill and NewKerala (July 2026)
+SEBI investor education: "Fake trading app scam" and "Pump and dump scam" explainers (investor.sebi.gov.in)
+The Hans India: Delhi Police bust Telegram task and film-rating scam (December 2026)
+Outlook Money: I4C warns investors against fake WhatsApp stock tips and trading apps
+National Cybercrime Reporting Portal: cybercrime.gov.in
 
 
 ---
@@ -744,7 +889,7 @@ Yes. Gains are taxed at a flat 30% plus 4% cess when you sell, swap or spend cry
 
 ## How to Start Crypto as a Beginner: 8 Steps (2026)
 URL: https://blocknbull.xyz/how-to-start-crypto/
-Updated: 2026-12-10
+Updated: 2026-12-20
 
 How to Start Crypto as a Beginner: 8 Steps (2026)
 Short answer:
@@ -812,7 +957,9 @@ Leverage magnifies losses and can wipe a position in minutes. Read our
 leverage guide
 before you ever try it.
 Following "guaranteed profit" groups.
-No one can guarantee returns. Paid signal groups and "recovery" offers are common scams.
+No one can guarantee returns. Paid signal groups and "recovery" offers are common scams. Learn the
+7 crypto scam patterns in India
+before you join any group.
 Using an unregistered or blocked exchange.
 If the platform is cut off in India, your funds can get stuck. Check the
 blocked list
@@ -1079,7 +1226,7 @@ DICGC deposit insurance limit: https://www.dicgc.org.in/
 
 ## Where to Invest in Crypto: The Right Platform and Products (2026)
 URL: https://blocknbull.xyz/where-to-invest-in-crypto/
-Updated: 2026-12-09
+Updated: 2026-12-20
 
 Where to Invest in Crypto: The Right Platform and Products (2026)
 Short answer:
@@ -1185,7 +1332,9 @@ Telegram community
 .
 Where not to invest
 Apps and Telegram groups promising fixed daily returns.
-Fixed high returns in crypto are a classic scam sign.
+Fixed high returns in crypto are a classic scam sign. See
+the 7 crypto scams hitting Indians
+and how to report one.
 Unregistered or blocked exchanges
 , however good the bonus looks.
 Tokens you found through a stranger's DM.
@@ -3620,7 +3769,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-17
+Updated: 2026-12-20
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
