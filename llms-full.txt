@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-20.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-21.
 
 
 ---
@@ -161,7 +161,7 @@ Crypto is high-risk and volatile. It is safer when you use a registered exchange
 
 ## Crypto Scams in India: The 7 Patterns and How to Report Them (2026)
 URL: https://blocknbull.xyz/crypto-scams-india/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Crypto Scams in India: The 7 Patterns and How to Report Them (2026)
 Short answer:
@@ -215,7 +215,7 @@ This is the end stage of most group scams. You are sent a link to download an ap
 The tell:
 an app installed from a private link, not the official store, and any platform that wants money before it lets you withdraw.
 3. Task scams ("like, rate, review and earn")
-It starts as a part-time job offer on WhatsApp or Telegram: like YouTube videos, rate films or review hotels for a small fee. The first payments are real, to build trust. Then come "prepaid" or "merchant" tasks, where you must deposit money first, often in USDT, to earn a bigger reward. The required deposit keeps growing until you stop. In December 2026, Delhi Police said a Telegram film-rating scheme they busted was linked to complaints at around 60 police stations.
+It starts as a part-time job offer on WhatsApp or Telegram: like YouTube videos, rate films or review hotels for a small fee. The first payments are real, to build trust. Then come "prepaid" or "merchant" tasks, where you must deposit money first, often in USDT, to earn a bigger reward. The required deposit keeps growing until you stop. In December 2026, police in Alwar, Rajasthan, arrested a man over a Telegram film-rating scheme in which one woman says she lost ₹1.20 crore; complaints against him reportedly sit at nearly 60 police stations.
 The tell:
 any job where you have to pay to keep earning.
 4. Slow-burn friendship and "wrong number" scams
@@ -295,7 +295,7 @@ Sources
 Ministry of Home Affairs, Press Information Bureau: Citizen Financial Cyber Fraud Reporting and Management System and helpline 1930 (2026)
 Indian Cybercrime Coordination Centre (I4C) advisory on WhatsApp and Telegram investment groups, as reported by The News Mill and NewKerala (July 2026)
 SEBI investor education: "Fake trading app scam" and "Pump and dump scam" explainers (investor.sebi.gov.in)
-The Hans India: Delhi Police bust Telegram task and film-rating scam (December 2026)
+The Hans India: "Woman duped of Rs 1.20 cr via Telegram film-rating tasks" (Alwar Cyber Police, 20 December 2026)
 Outlook Money: I4C warns investors against fake WhatsApp stock tips and trading apps
 National Cybercrime Reporting Portal: cybercrime.gov.in
 
@@ -3769,7 +3769,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
