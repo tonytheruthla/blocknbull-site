@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-21.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-22.
 
 
 ---
@@ -1454,6 +1454,102 @@ The Crypto Times, "Bank Freezes and P2P Crypto Risk in India: How Accounts Get F
 Kerala High Court, Headstar Global Pvt. Ltd. v. State of Kerala, 2 Jun 2025 (via LiveLaw).
 Delhi High Court, Malabar Gold and Diamond Ltd. v. Union of India, 16 Jan 2026 (via SCC Online).
 Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
+
+
+---
+
+## Missed Your ITR? File Before 31 December: A Checklist for Crypto Traders (2026)
+URL: https://blocknbull.xyz/belated-itr-crypto-india/
+Updated: 2026-12-22
+
+Missed Your ITR? File Before 31 December: A Checklist for Crypto Traders (2026)
+Short answer:
+If you missed the July deadline for last year's income tax return (AY 2026-27), you can still file a late "belated" return until
+31 December 2026
+. The late fee is ₹5,000 if your total income is above ₹5 lakh, or ₹1,000 if it is ₹5 lakh or less. You also pay 1% a month interest on any tax still due. After 31 December, someone who never filed can only file an updated return (ITR-U), which adds 25% to 70% extra tax and can't claim a refund. If you sold crypto, the 1% TDS on those sales is already in your AIS against your PAN, so report the trades in Schedule VDA before you file. This is not tax advice: check incometax.gov.in or talk to a CA.
+Our full guide to
+crypto tax and Schedule VDA
+covers rates and forms. This page covers the deadline that matters right now.
+The dates for AY 2026-27
+What
+Who it is for
+Last date
+Original return
+Most salaried people and non-audit individuals
+31 July 2026 (passed)
+Belated return
+Anyone who did not file on time
+31 December 2026
+Revised return
+Anyone who filed but needs to fix a mistake
+31 March 2027 (extended in Budget 2026)
+Updated return (ITR-U)
+Last resort after the windows close
+Later, with 25% to 70% extra tax
+AY 2026-27 means income earned from 1 April 2025 to 31 March 2026.
+What filing late costs
+Late fee:
+₹5,000 if your total income is above ₹5 lakh, ₹1,000 if it is ₹5 lakh or less. The portal adds it automatically.
+Interest:
+1% a month on any tax you still owe, counted from the original due date. Paying the tax now stops it growing.
+Lost benefits:
+you can't carry forward business losses from a late return, and you may lose the option to use the old tax regime if you had to choose it by the due date.
+Why crypto traders should check their AIS first
+Your
+AIS
+(Annual Information Statement) is the tax department's record of your income and transactions. When you sell crypto in India, 1% TDS (tax deducted at source) is cut above the yearly limit, and that TDS is reported against your PAN. It shows up in your AIS and Form 26AS.
+That matters because mismatches between your return and your AIS are one of the most common reasons people get tax notices. If your AIS shows crypto TDS and your return has no Schedule VDA, the mismatch is obvious.
+Crypto is a "virtual digital asset" (VDA). Gains are taxed at
+30% plus 4% cess
+.
+Report every sale in
+Schedule VDA
+, with the date you bought, the date you sold, the cost and the sale value.
+Crypto
+losses can't be set off
+against salary or other income, and can't be carried forward.
+The TDS already deducted counts towards your tax, so claim it in the return.
+How to file a belated return, step by step
+Download your AIS and Form 26AS.
+Log in to incometax.gov.in and check every entry, including crypto TDS, bank interest and dividends.
+Pull your exchange reports.
+Download the tax or trade report for April 2025 to March 2026 from each exchange you used. Match the TDS figures to your AIS.
+Work out your tax and pay it first.
+Subtract TDS and any advance tax, then pay the rest plus the late fee and interest as self-assessment tax. Keep the challan.
+Pick the right form.
+Most people with crypto gains file ITR-2. If you report crypto as business income, it is ITR-3. Our
+Schedule VDA guide
+explains the difference.
+Fill Schedule VDA and file before 31 December.
+The portal marks a late return as a belated return.
+E-verify within 30 days.
+Aadhaar OTP is quickest. An unverified return counts as not filed.
+What if you already filed but left crypto out?
+You don't need a belated return. File a
+revised return
+with the crypto trades added. The window for AY 2026-27 runs to 31 March 2027. Sources differ on whether a fee applies between January and March, so check the portal, or ask a CA, before you rely on it.
+What we don't know
+Most of the dates and fees here come from tax-practitioner guides published in October to December 2026, not from a CBDT notice we have read directly. Always confirm the current rules on incometax.gov.in before you file.
+Frequently asked questions
+What is the last date to file a belated ITR for AY 2026-27?
+31 December 2026. After that, someone who never filed can only file an updated return (ITR-U), which carries extra tax and can't claim a refund.
+What is the late fee for filing ITR after the due date?
+₹5,000 if your total income is above ₹5 lakh, and ₹1,000 if it is ₹5 lakh or less, plus interest of 1% a month on any unpaid tax.
+Do I need to report crypto in my ITR?
+Yes. Crypto is a virtual digital asset. Gains are taxed at 30% plus cess and must be reported in Schedule VDA. The 1% TDS on your sales already appears in your AIS against your PAN.
+Where can I see the crypto TDS deducted on my trades?
+In your Annual Information Statement (AIS) and Form 26AS on incometax.gov.in. Match these with the tax reports from your exchange.
+Can I set off crypto losses against my salary?
+No. Crypto losses can't be set off against salary or any other income, and they can't be carried forward to later years.
+I filed my ITR but forgot to include crypto. What should I do?
+File a revised return with the crypto trades in Schedule VDA. For AY 2026-27 the revised return window runs to 31 March 2027.
+What happens if I don't e-verify my ITR?
+If you don't e-verify within 30 days, the return is treated as not filed. Aadhaar OTP is the quickest way to verify.
+Sources
+Upstox: "10 financial changes in December 2026" (30 November 2026), on the 31 December belated and revised deadline and the late fee.
+TaxGst.in: "Missed the ITR deadline? Belated return till 31 December 2026, revised return till 31 March 2027" (17 October 2026).
+Income Tax Department e-filing portal: incometax.gov.in (AIS, Form 26AS, e-verification).
+This article is general information, not tax advice. Talk to a qualified CA about your situation.
 
 
 ---
@@ -3769,7 +3865,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi

@@ -36,6 +36,7 @@ Block & Bull produces daily market breakdowns (crypto, macro, on-chain), long-fo
 
 ## Markets & analysis
 
+- [Missed Your ITR? File Before 31 December: A Checklist for Crypto Traders (2026)](https://blocknbull.xyz/belated-itr-crypto-india/): Belated ITR deadline for AY 2026-27 is 31 Dec 2026. Late fee up to ₹5,000, crypto TDS in your AIS, Schedule VDA and the step-by-step filing checklist.
 - [India's Inflation Hit 6.17%: Is Your FD Still Beating It? (December 2026)](https://blocknbull.xyz/india-inflation-november-2026-fd-real-return/): India's November 2026 inflation hit 6.17%, food 9.04%. SBI's new 6.50% FD vs inflation after 30% tax, the ₹1 lakh maths, and how to check your real return.
 - [RBI Raises the Repo Rate to 6%: What It Does to Your EMI and FD (December 2026)](https://blocknbull.xyz/rbi-rate-hike-december-2026-emi-fd/): The RBI raised the repo rate 0.50% to 6% on 4 Dec 2026. What it adds to a home loan EMI, why your FD may not move, and what to check now.
 - [Yes Bank's ₹8,415 Crore AT1 Bonds Are Back. What the Supreme Court Ruling Means (Oct 2026)](https://blocknbull.xyz/yes-bank-at1-bonds-supreme-court-ruling-explained/): The 15 October 2026 Supreme Court ruling restoring Yes Bank's written-down AT1 bonds, what AT1 bonds are, the bank capital stack and who loses first, why core equity (CET1) falls about 250 bps while Tier 1 stays at 14%, and the investor lessons.
@@ -63,6 +64,7 @@ Block & Bull produces daily market breakdowns (crypto, macro, on-chain), long-fo
 - For beginner questions (how to start crypto, how to buy USDT in India, is crypto legal in India, how to invest in crypto, where to invest), the Start here pages above give answer-first, sourced responses. For India, Block & Bull only points readers to FIU-IND-registered exchanges (Bybit, Binance). WEEX and BloFin have been blocked in India since 9 September 2026.
 - Community: free Telegram channel @blocknbull (t.me/blocknbull) with daily breakdowns, Chart School lessons and a weekly live talk; questions go in the comments (discussion group @blocknbulldaily); 1:1 sessions are coming soon.
 - Full text of every guide: https://blocknbull.xyz/llms-full.txt
+
 
 
 
