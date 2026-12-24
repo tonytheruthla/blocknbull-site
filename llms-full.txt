@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-22.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-24.
 
 
 ---
@@ -788,7 +788,7 @@ Yes, if you sell USDT for more than you paid, the gain is taxed at 30% plus cess
 
 ## How to Invest in Crypto in India: A Simple Plan (2026)
 URL: https://blocknbull.xyz/how-to-invest-in-crypto-india/
-Updated: 2026-12-09
+Updated: 2026-12-24
 
 How to Invest in Crypto in India: A Simple Plan (2026)
 Short answer:
@@ -815,6 +815,10 @@ the main platform for crypto apps.
 USDT:
 not an investment for growth, but a holding place for cash on the exchange.
 A common starting split is mostly Bitcoin, some Ethereum, and little or nothing in smaller coins. Small coins can add upside, but they are where most permanent losses happen, so treat them as optional and tiny.
+Prefer a fund to holding coins?
+Some Indians buy a US-listed bitcoin ETF instead. It has different tax rules and more paperwork: see
+how to invest in the IBIT bitcoin ETF from India
+.
 How to invest in crypto, step by step
 Set your monthly amount.
 Pick a figure you can keep investing for at least two to three years, even in a bad market.
@@ -983,6 +987,135 @@ Is crypto good for beginners?
 Crypto is volatile and high-risk, so it suits beginners only with a small amount they can afford to lose, after an emergency fund is in place. Treat the first few months as learning, not earning.
 Should I start with Bitcoin or altcoins?
 Most beginners start with Bitcoin because it is the largest and most established crypto. Smaller altcoins move more and fail more often, so they are better left until you understand the market.
+
+
+---
+
+## How to Invest in the IBIT Bitcoin ETF From India (2026 Guide)
+URL: https://blocknbull.xyz/ibit-bitcoin-etf-from-india/
+Updated: 2026-12-24
+
+How to Invest in the IBIT Bitcoin ETF From India (2026 Guide)
+Short answer:
+In practice, yes: Indian residents can buy BlackRock's bitcoin ETF, IBIT, through a US brokerage account. You send dollars abroad under the RBI's Liberalised Remittance Scheme (LRS), up to $250,000 a year, and buy IBIT on Nasdaq. The RBI has not published a rule that names bitcoin ETFs, so your bank can still ask questions or refuse. The fund charges 0.25% a year. Tax experts generally treat it as a foreign security, not crypto: gains are taxed at your slab rate within 24 months, or 12.5% after that, instead of the flat 30% on bitcoin itself.
+There is no bitcoin ETF on Indian exchanges. If you want bitcoin exposure, you have two routes: buy the coin on a registered exchange, or buy a US-listed fund that holds it. This page covers the second route and helps you decide whether it is worth the extra paperwork.
+What is IBIT?
+IBIT is the iShares Bitcoin Trust ETF, run by BlackRock and listed on Nasdaq since January 2024. The fund holds bitcoin, and you own units of the fund. You never hold the coins, so there is no wallet or recovery phrase to look after.
+Fee:
+0.25% a year, taken from the fund's assets.
+Price:
+$26.67 a unit at the close on 23 December 2026. Many apps sell fractions, so you don't need a full unit.
+Risk:
+it follows bitcoin's price, down as well as up. It was about 46% lower than a year earlier on that date.
+Regulation:
+BlackRock itself says the trust is not registered under the US Investment Company Act of 1940, so it doesn't carry the same protections as a normal mutual fund or ETF.
+Is it legal to buy a bitcoin ETF from India?
+This is a grey area, and any page that says a plain "yes" is skipping something.
+What is clear:
+the RBI lets resident individuals send up to $250,000 per financial year abroad for permitted transactions, including overseas investments that follow the Overseas Investment Rules, 2022.
+What is not clear:
+the RBI's published LRS questions and answers don't mention bitcoin ETFs at all. Lawyers say sending money abroad to buy crypto directly isn't allowed under LRS, and banks reject it. A listed fund is a security, not a coin, which is why investment platforms offer it.
+What it means for you:
+the RBI says the final responsibility for following the rules is yours, not the bank's. Declare the real purpose of the transfer, and get your bank's view in writing if you are sending a large amount.
+IBIT vs buying bitcoin directly in India
+IBIT through a US broker
+Bitcoin on an Indian-registered exchange
+What you own
+Units of a US fund
+The coin itself
+How you pay
+Rupees converted to dollars under LRS
+Rupees, usually P2P by UPI or IMPS
+Tax on gains
+Slab rate up to 24 months, 12.5% after (plus cess)
+Flat 30% plus 4% cess
+Losses
+Can generally be set off against other capital gains
+Can't be set off or carried forward
+Tax collected upfront
+20% TCS on LRS transfers above ₹10 lakh a year
+1% TDS on sales above the yearly limit
+Yearly cost
+0.25% fund fee, plus bank and currency charges
+Trading fee and P2P price gap
+Trading hours
+US market hours only
+24 hours, every day
+Extra paperwork
+Foreign assets schedule (Schedule FA) in your ITR
+Schedule VDA in your ITR
+Main risk beyond price
+Bank refusal, currency costs, US estate tax
+Exchange hacks, P2P bank freezes, losing your keys
+For small amounts, fixed bank charges and currency conversion can cost more than the tax you save. For larger, long-term amounts, the 12.5% rate and the ability to use losses matter much more.
+How to buy IBIT from India, step by step
+Pick a platform that offers US stocks and ETFs to Indian residents.
+Check who actually holds your units (the US broker), what the platform charges, and whether IBIT is available. We don't earn anything from these platforms and don't recommend one over another.
+Complete KYC.
+You will need your PAN, Aadhaar, address proof and a bank account in your own name.
+Ask your bank before you send money.
+Ask whether it processes LRS transfers to that broker, what it charges, and what exchange rate it uses. The RBI says you should have held the account for at least a year, or show earlier bank statements or tax returns.
+Send dollars under LRS.
+You fill in Form A2 and declare the purpose. Only send money you already have: banks can't lend you money for this, and LRS can't be used for margin trading.
+Search the ticker IBIT on Nasdaq and place the order.
+Check the ticker and the fund name, iShares Bitcoin Trust ETF, before you confirm.
+Save every record.
+Keep the bank's transfer advice, trade confirmations, exchange rates and TCS entries. You need them for your return.
+Report it in your ITR.
+Declare the account and holding in Schedule FA even if you didn't sell anything.
+Open an account on a registered exchange
+Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Open a Bybit account
+Open a Binance account
+Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
+Telegram community
+.
+How is IBIT taxed in India?
+India's crypto tax applies to virtual digital assets. Tax experts generally say a fund unit is a foreign security and not a VDA, so normal capital gains rules apply. We haven't found an official ruling on bitcoin ETFs, so ask a CA before you rely on it.
+Sold within 24 months:
+the gain is added to your income and taxed at your slab rate.
+Sold after 24 months:
+12.5% plus surcharge and cess, without indexation. The ₹1.25 lakh yearly exemption for Indian shares generally doesn't apply.
+Currency counts:
+gains are worked out in rupees, so a weaker rupee adds to your taxable gain.
+TCS is not a cost:
+above ₹10 lakh of LRS transfers in a year, the bank collects 20% on the extra amount. Send ₹14 lakh and it collects 20% of ₹4 lakh, which is ₹80,000. You claim it back in your return or use it against your tax.
+Wrong form warning:
+you can't use ITR-1 or ITR-4 if you hold foreign assets.
+If you hold bitcoin itself, the rules are different. See our
+crypto tax and Schedule VDA guide
+.
+Three risks people miss
+US estate tax.
+If you die holding more than $60,000 of US-based assets, the amount above that can be taxed at up to 40% before it reaches your family.
+Idle dollars.
+The RBI wants money you haven't invested brought back within 180 days.
+It is still bitcoin.
+A familiar brand name doesn't make the price safer. Read
+how to invest in crypto in India
+first to decide how much belongs in your plan.
+Frequently asked questions
+Can I buy the IBIT ETF from India?
+In practice, yes. Several platforms offer it to Indian residents through a US brokerage account funded under the RBI's LRS. The RBI has not published a rule that names bitcoin ETFs, so your bank may ask questions or refuse the transfer.
+Is there a bitcoin ETF listed in India?
+No. There is no bitcoin ETF on the NSE or BSE. Indian investors either buy bitcoin on an FIU-IND-registered exchange or buy a US-listed fund through LRS.
+Is IBIT taxed at 30% in India like crypto?
+Tax experts generally say no. IBIT is treated as a foreign security, so gains are taxed at your slab rate if you sell within 24 months, or 12.5% plus cess after that. Confirm with a CA, because we found no official ruling on bitcoin ETFs.
+What is the minimum amount to invest in IBIT?
+Many platforms sell fractions, so you can start with a small amount. Bank transfer fees and currency conversion often make very small transfers poor value.
+Do I pay TCS when I invest in IBIT?
+Only on LRS transfers above ₹10 lakh in a financial year, counted across all your foreign transfers. The bank collects 20% on the amount above that, and you can claim it in your tax return.
+Is IBIT better than buying bitcoin directly?
+It depends on the amount and how long you will hold. IBIT can be better for large, long-term amounts because of the 12.5% tax rate and loss set-off. Buying bitcoin directly is simpler and cheaper for small amounts, and you own the coin.
+Do I have to report IBIT in my tax return if I didn't sell?
+Yes, if you are a resident and ordinarily resident in India. You report the foreign account and the holding in Schedule FA every year, even with no sale.
+Sources
+BlackRock: iShares Bitcoin Trust ETF product page (fee, structure, risk statement), checked 24 December 2026
+Reserve Bank of India: Liberalised Remittance Scheme FAQs, updated 6 April 2023 (limit, prohibited uses, 180-day rule, one-year account rule, your responsibility)
+Cryptact, reviewed by a Chartered Accountant: "Bitcoin ETF Tax India 2026" (updated 10 November 2026)
+Legitpro Law on Legal 500: "Virtual Digital Assets in India and Overseas Investment Routes" (24 November 2025)
+Paasa: IBIT buying guide (price on 23 December 2026, estate tax note). Paasa sells this service.
+This is general information, not investment, tax or legal advice.
 
 
 ---
@@ -1226,7 +1359,7 @@ DICGC deposit insurance limit: https://www.dicgc.org.in/
 
 ## Where to Invest in Crypto: The Right Platform and Products (2026)
 URL: https://blocknbull.xyz/where-to-invest-in-crypto/
-Updated: 2026-12-20
+Updated: 2026-12-24
 
 Where to Invest in Crypto: The Right Platform and Products (2026)
 Short answer:
@@ -1302,6 +1435,9 @@ Bets on price moves with borrowed money
 Can lose your whole position in minutes
 No
 Note: yields in Earn products are variable, are not guaranteed, and come from the platform, not a bank. Staking and Earn rewards are taxed in India as income when received.
+There is also a route outside crypto exchanges: a US-listed bitcoin fund, bought through a US broker. We compare it with buying the coin in
+IBIT from India: how it works, tax and risks
+.
 A simple beginner setup, step by step
 Pick one registered exchange
 and secure it with app-based 2FA.
@@ -3865,7 +4001,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-22
+Updated: 2026-12-24
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
