@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-24.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-27.
 
 
 ---
@@ -64,7 +64,7 @@ We never DM first and never ask for passwords, seed phrases or OTPs.
 
 ## Crypto for Beginners in India: Start Here (2026 Guide)
 URL: https://blocknbull.xyz/crypto-for-beginners/
-Updated: 2026-12-20
+Updated: 2026-12-27
 
 Crypto for Beginners in India: Start Here (2026 Guide)
 Short answer:
@@ -107,6 +107,8 @@ How to invest in crypto in India
 Choose the right products.
 Spot, recurring buy and savings first; futures last. →
 Where to invest in crypto
+New to charts? →
+How to read a crypto chart
 Understand the costs.
 →
 Crypto exchange fees in India
@@ -891,6 +893,127 @@ Yes. Gains are taxed at a flat 30% plus 4% cess when you sell, swap or spend cry
 
 ---
 
+## How to Read Crypto Charts: A 10-Minute Guide for Beginners (2026)
+URL: https://blocknbull.xyz/how-to-read-crypto-charts/
+Updated: 2026-12-27
+
+How to Read Crypto Charts: A 10-Minute Guide for Beginners (2026)
+Short answer:
+To read a crypto chart, check five things in this order: the timeframe, the trend, support and resistance, the candles at those levels, and volume. Each candle shows four prices for one period: open, high, low and close. Green means price closed higher than it opened, red means lower. Support is a floor where buyers stepped in before, and resistance is a ceiling where sellers did. A chart shows what has happened. It never guarantees what happens next.
+You can learn the basics in about ten minutes. This guide uses simple examples first, then Bitcoin's real 2026 chart, including the moment a well-known support level failed.
+What does one candle tell you?
+A candle covers one period that you choose: a minute, an hour, a day or a week.
+Part
+What it shows
+Open
+The price when the period started
+Close
+The price when it ended
+High
+The highest price in that period (top of the upper wick)
+Low
+The lowest price in that period (bottom of the lower wick)
+Body
+The distance between open and close
+Wick
+Where price went but didn't stay
+Big body:
+one side was in control for that period.
+Tiny body:
+neither side won.
+Long upper wick:
+buyers pushed price up, then sellers pushed it back down.
+Long lower wick:
+sellers pushed price down, then buyers pushed it back up.
+What are support and resistance?
+Support
+is a price area where falls have stopped before, because buyers stepped in.
+Resistance
+is a price area where rises have stopped before, because sellers stepped in.
+Three rules help beginners most:
+Draw zones, not thin lines.
+Price often pokes through a level and comes back.
+Look for at least two past reactions.
+One bounce could be chance.
+Wait for the close.
+Many traders only call a level broken when a candle closes beyond it. A wick through it isn't enough.
+When support breaks, it can start acting as resistance. Traders call this a support and resistance flip, or SR flip.
+A real example: Bitcoin's $60,000 level in 2026
+When
+What price did near $58,000 to $60,000
+February 2026
+Fell to about $59,980 and bounced
+June 2026
+Fell to about $57,800 and bounced, then rose above $87,000 by late September
+November 2026
+Dipped to about $55,100, but the week still closed above $61,000
+Week of 30 November 2026
+Fell as low as about $40,800 and closed the week near $46,400
+The lesson is not that support works or doesn't work. It held several times, and then it didn't. A level that held before can still break, which is why traders decide in advance where they would accept being wrong.
+How to read a crypto chart, step by step
+Pick one timeframe.
+Beginners should start with the daily chart. Shorter charts have more noise and more false signals.
+Find the trend.
+Higher highs and higher lows mean an uptrend. Lower highs and lower lows mean a downtrend. Neither means a sideways range.
+Mark support and resistance.
+Draw one or two zones where price has clearly turned before. More than four usually means too many.
+Read the candles at those zones.
+A long wick or a strong close at support means more than the same candle in the middle of nowhere.
+Check volume.
+Volume is how much was traded. A break with high volume is usually taken more seriously than one with low volume.
+Decide where you'd be wrong.
+Before any trade, pick the price that proves your idea wrong, and how much you can afford to lose if it gets there.
+Open an account on a registered exchange
+Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Open a Bybit account
+Open a Binance account
+Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
+Telegram community
+.
+Mistakes beginners make with charts
+Trading a single candle.
+One wick is a clue, not a signal. Wait for the next candle.
+Jumping between timeframes
+until one agrees with you.
+Adding too many indicators.
+Learn price, levels and volume first.
+Using leverage while learning.
+At 10x, a move of about 10% against you can wipe out your margin. Read
+how leverage works
+before you try it.
+Trusting chart screenshots in chat groups.
+They're easy to fake. See
+common crypto scams in India
+.
+If you're investing for years rather than trading, you need charts far less. A
+monthly plan
+matters more.
+Frequently asked questions
+How do I read crypto charts as a beginner?
+Start with the daily chart. Find the trend, mark one or two support and resistance zones, look at how candles behave there, then check volume. Practise on past charts before risking money.
+What do the green and red candles mean?
+Green means the price closed higher than it opened in that period. Red means it closed lower. The colour tells you about that period only, not the next one.
+What is support and resistance in crypto?
+Support is a price area where falls have stopped before because buyers stepped in. Resistance is an area where rises have stopped because sellers stepped in. Both are zones, and both can break.
+What is an SR flip?
+An SR flip is when a broken support level starts acting as resistance, or a broken resistance level starts acting as support. Traders watch for price to return to the level and get rejected or held there.
+Which timeframe is best for beginners?
+The daily chart. It has less noise than the 5-minute or 1-hour chart and gives you time to think. Weekly charts are useful for seeing the bigger trend.
+Can chart patterns predict the price of Bitcoin?
+No. Charts show what buyers and sellers have already done. They can help you plan and manage risk, but no pattern works every time.
+Where can I learn chart reading for free?
+Our Chart School series teaches one idea at a time in short videos, free, on the
+Block & Bull Telegram channel
+. Lessons so far cover candlesticks, wicks, and support and resistance.
+Sources
+Bitcoin weekly prices: Gate BTC/USDT candles, 29 December 2025 to 20 December 2026, read on 26 December 2026
+Charts: drawn by Block & Bull from that data; example charts are illustrations
+Further reading: OKX Learn and Coin Bureau guides to reading crypto charts
+Educational only. Not financial advice.
+
+
+---
+
 ## How to Start Crypto as a Beginner: 8 Steps (2026)
 URL: https://blocknbull.xyz/how-to-start-crypto/
 Updated: 2026-12-20
@@ -1122,7 +1245,7 @@ This is general information, not investment, tax or legal advice.
 
 ## Is Crypto Legal in India? The 2026 Answer, With Dates
 URL: https://blocknbull.xyz/is-crypto-legal-in-india/
-Updated: 2026-12-04
+Updated: 2026-12-27
 
 Is Crypto Legal in India? The 2026 Answer, With Dates
 Short answer:
@@ -1161,6 +1284,9 @@ Same 30% tax and 1% TDS, new section numbers
 9 September 2026
 FIU-IND ordered 15 unregistered offshore platforms blocked, including WEEX and BloFin
 Do not use these from India
+16 December 2026
+Parliament's Standing Committee on Finance adopted its draft report on crypto. Its chairman said full legalisation now would be a "very wrong step"
+Nothing changes for you today. It is advice to the government, not a law
 What is allowed and what is not
 Allowed:
 Buying, holding and selling crypto through an FIU-IND-registered exchange.
@@ -1172,7 +1298,16 @@ Using crypto as legal tender. Shops do not have to accept it, and there is no le
 Using exchanges that FIU-IND has ordered blocked. If an unregistered platform is cut off, getting your money out can become very hard.
 Skipping tax. Exchanges report your transactions, and the 1% TDS creates a record against your PAN.
 Is crypto going to be banned in India?
-Nobody can promise anything about future policy, but here is where things stand. As of the latest public reports, there is no crypto ban bill before Parliament. A government discussion paper on crypto policy has been expected since 2024 and has been delayed repeatedly; it had not been published as of mid-2026. The RBI remains sceptical of private crypto and is pushing its own digital rupee (e₹), which has been in pilot since December 2022.
+Nobody can promise anything about future policy, but here is where things stand on 27 December 2026. No crypto bill, for or against, is on the government's list for Parliament's Winter Session (21 to 30 December). A government discussion paper on crypto policy has been expected since 2024 and has been delayed repeatedly.
+What the December 2026 panel report means.
+On 16 December, Parliament's Standing Committee on Finance adopted its draft report on virtual digital assets. Headlines said it "opposes legalising crypto", which confuses many people. Three points help:
+It did not make crypto illegal.
+You can still buy, hold and sell. The panel's view is that India should build stronger supervision before giving crypto formal recognition.
+It reportedly wants the tax reviewed.
+Press reports say it asked for a time-bound study of whether the 30% tax and 1% TDS push traders to offshore platforms. The rates have not changed.
+It is not final or public yet.
+On 21 December the report was still waiting to be presented in Parliament, so its exact wording may differ from press reports.
+The RBI remains sceptical of private crypto and is pushing its own digital rupee (e₹), which has been in pilot since December 2022.
 The direction since 2022 has been
 tax it, track it, and register the platforms
 , not ban it. Every step above added oversight while keeping ownership legal.
@@ -1203,6 +1338,8 @@ The rules above are India-specific. In most countries crypto is legal to own, bu
 Frequently asked questions
 Is crypto legal in India in 2026?
 Yes. You can legally buy, hold and sell crypto in India. It is taxed at 30% plus cess on gains, it is not legal tender, and exchanges serving Indian users must be registered with FIU-IND.
+Did Parliament's panel make crypto illegal in December 2026?
+No. The Standing Committee on Finance adopted a draft report on 16 December 2026 advising against full legalisation for now. It is a recommendation, not a law. Buying, holding and selling crypto remains legal and taxed.
 Is Bitcoin banned in India?
 No. Bitcoin is not banned. The 2018 RBI banking restriction was struck down by the Supreme Court on 4 March 2020, and Bitcoin has been taxed as a Virtual Digital Asset since April 2022.
 Is Binance legal in India?
@@ -1219,6 +1356,9 @@ Ministry of Finance, PMLA notification bringing VDA service providers under the 
 Ministry of Finance answer to Lok Sabha Unstarred Question No. 5805, 30 March 2026 (54 registered providers as of 9 March 2026)
 FIU-IND orders: Binance penalty (19 June 2024), Bybit penalty (31 January 2025)
 Press Information Bureau release on 15 offshore platforms, 9 September 2026
+ANI: Finance panel adopts VDA report, 16 December 2026 (chairman's statement)
+crypto.news, citing PTI, The Economic Times and The Times of India: panel report and tax review, 17 December 2026
+The Crypto Times: no crypto bill listed for the Winter Session, 21 December 2026
 
 
 ---
@@ -4001,7 +4141,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-24
+Updated: 2026-12-27
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
