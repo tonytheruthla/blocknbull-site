@@ -40,7 +40,7 @@ How we make money, stated plainly
 Referral links.
 Some links to exchanges are referral links. If you sign up through one, the exchange may pay us a commission, at no cost to you. Pages with referral links say so.
 Who we link to.
-For readers in India, we only point to exchanges registered with FIU-IND, primarily Bybit and CoinSwitch. We do not link WEEX or BloFin, which are blocked in India.
+For readers in India, we only point to exchanges registered with FIU-IND, mainly Bybit and CoinSwitch. We also link Binance on pages about it. We do not link WEEX or BloFin, which are blocked in India.
 What referral money does not buy.
 It does not change the facts we report. Our reviews cover the bad news too, such as Bybit's February 2025 hack and the penalties both exchanges paid in India.
 We never sell signals
