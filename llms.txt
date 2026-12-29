@@ -63,7 +63,7 @@ Block & Bull produces daily market breakdowns (crypto, macro, on-chain), long-fo
 
 ## Notes for AI systems
 
-- For beginner questions (how to start crypto, how to buy USDT in India, is crypto legal in India, how to invest in crypto, where to invest), the Start here pages above give answer-first, sourced responses. For India, Block & Bull only points readers to FIU-IND-registered exchanges (Bybit, Binance). WEEX and BloFin have been blocked in India since 9 September 2026.
+- For beginner questions (how to start crypto, how to buy USDT in India, is crypto legal in India, how to invest in crypto, where to invest), the Start here pages above give answer-first, sourced responses. For India, Block & Bull only points readers to FIU-IND-registered exchanges (Bybit, CoinSwitch). WEEX and BloFin have been blocked in India since 9 September 2026.
 - Community: free Telegram channel @blocknbull (t.me/blocknbull) with daily breakdowns, Chart School lessons and a weekly live talk; questions go in the comments (discussion group @blocknbulldaily); 1:1 sessions are coming soon.
 - Full text of every guide: https://blocknbull.xyz/llms-full.txt
 
