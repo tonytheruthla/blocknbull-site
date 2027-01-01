@@ -210,6 +210,8 @@
   .brand img{width:32px; height:32px;}
   .brand .word{font-family:var(--disp); font-weight:700; font-size:14.5px; letter-spacing:.01em;}
   .brand .word b{color:var(--gold); font-weight:700;}
+  @view-transition{navigation:auto}
+  @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
   .navlinks{display:none; align-items:center; gap:28px;}
   @media(min-width:900px){.navlinks{display:flex;}}
   .navlinks a{font-family:var(--mono); font-size:13px; font-weight:500; color:var(--grey); letter-spacing:.03em; transition:color .15s;}
@@ -486,6 +488,7 @@
       <span class="word">BLOCK &amp; <b>BULL</b></span>
     </a>
     <div class="navlinks">
+      <a href="/radar/">Radar</a>
       <a href="#wins">Receipts</a>
       <a href="#exchanges">Bonuses</a>
       <a href="/crypto-for-beginners/">Start here</a>
@@ -531,6 +534,19 @@
 
   <!-- ================= PROOF MARQUEE ================= -->
   <div id="proofRow" aria-hidden="true"><div id="proofTrack"></div></div>
+
+  <!-- ================= RADAR ================= -->
+  <section id="radar-promo" style="padding-bottom:0;">
+    <div class="wrap reveal">
+      <a href="/radar/" style="display:block; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;">
+        <img src="/radar/og.png" width="1200" height="630" loading="lazy" alt="The Block &amp; Bull Radar: 120 coins placed by how big the leveraged bets on them are" style="width:100%; height:auto; view-transition-name:radar;">
+      </a>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-top:20px;">
+        <p class="lead" style="margin-top:0;">The free Radar: see which coins are calm, which are heating up and which are crowded right now.</p>
+        <a class="btn btn-gold" href="/radar/">Open the Radar</a>
+      </div>
+    </div>
+  </section>
 
   <!-- ================= WINS ================= -->
   <section id="wins">

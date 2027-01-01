@@ -59,6 +59,7 @@ Block & Bull produces daily market breakdowns (crypto, macro, on-chain), long-fo
 ## About
 
 - [Homepage](https://blocknbull.xyz/): daily market breakdowns, documented trade receipts, and exchange bonus comparisons.
+- [Crypto Radar](https://blocknbull.xyz/radar/): free live dashboard of open interest against market cap for 120 coins
 - [All guides](https://blocknbull.xyz/articles/)
 
 ## Notes for AI systems

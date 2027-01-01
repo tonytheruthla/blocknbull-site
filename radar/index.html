@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Radar: real move or crowded trade? | Block &amp; Bull</title>
+<meta name="description" content="Free live radar for 120 coins. Check open positions against market cap, funding and how leverage could wipe out trades.">
+<link rel="canonical" href="https://blocknbull.xyz/radar/">
+<meta name="theme-color" content="#0B0D12">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Block &amp; Bull">
+<meta property="og:url" content="https://blocknbull.xyz/radar/">
+<meta property="og:title" content="Real move or crowded trade? | Block &amp; Bull Radar">
+<meta property="og:description" content="See leveraged bets against market cap for 120 coins. Free to use. No signup.">
+<meta property="og:image" content="https://blocknbull.xyz/radar/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@blocknbull">
+<meta name="twitter:image" content="https://blocknbull.xyz/radar/og.png">
+<link rel="icon" href="/assets/brand/icon-dark.png">
+<link rel="apple-touch-icon" href="/assets/brand/icon-dark.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Block & Bull Radar","url":"https://blocknbull.xyz/radar/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Live open interest against market cap for 120 crypto coins, with funding, a leverage survival test and a guessing game."}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Archivo:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="radar.css">
+<script src="/assets/js/leads.js" defer></script>
+<script type="module" src="radar.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the radar</a>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="/"><img src="/assets/brand/icon-dark.png" alt="" width="32" height="32"><span class="mark">Block &amp; <b>Bull</b></span></a>
+    <div class="links"><a href="#read">How it works</a><a href="#survive">Leverage test</a><a href="#game">Play</a><a href="#desk">The Desk</a><a href="#table">All coins</a></div>
+    <div class="right">
+      <button type="button" class="hud" id="hudBtn" aria-expanded="false" aria-controls="hud" data-cur="Your progress"><i class="ring"></i><span id="hudRank">Tourist</span><small id="hudDay">Day 1</small></button>
+      <a class="btn gold small" href="https://t.me/blocknbull" target="_blank" rel="noopener" data-copy="nav.cta">Join Telegram</a>
+    </div>
+    <div class="hudpop" id="hud" hidden></div>
+  </nav>
+</header>
+
+<main id="main">
+  <div id="top">
+    <section class="wrap head" id="hero">
+      <div>
+        <h1 data-copy="hero.h1">Real move or crowded trade?</h1>
+        <p class="lead" id="live" data-copy="hero.lead">See the leveraged bets on 120 coins. Find the real moves and crowded trades.</p>
+      </div>
+      <p class="status" id="status" role="status">Loading live prices</p>
+    </section>
+
+    <section class="wrap scope" aria-label="Radar">
+      <div class="stage">
+        <div class="bar">
+          <div class="seg" id="zones" role="group" aria-label="Show coins by leverage">
+            <button type="button" data-z="all" aria-pressed="true">All</button>
+            <button type="button" data-z="0" aria-pressed="false"><i class="sw z0"></i>Calm <b></b></button>
+            <button type="button" data-z="1" aria-pressed="false"><i class="sw z1"></i>Heating up <b></b></button>
+            <button type="button" data-z="2" aria-pressed="false"><i class="sw z2"></i>Crowded <b></b></button>
+          </div>
+          <form class="find" id="find" role="search"><label class="vh" for="q">Find a coin</label><input id="q" list="names" placeholder="Find a coin" autocomplete="off" autocapitalize="characters" spellcheck="false"><datalist id="names"></datalist></form>
+        </div>
+        <div class="dial" id="dial">
+          <div class="aura" aria-hidden="true"></div>
+          <canvas id="radar" tabindex="0" role="application" aria-label="Radar of coins. Use the arrow keys to move between coins. The full list is in the table below."></canvas>
+          <div class="tip" id="tip" aria-hidden="true"></div>
+        </div>
+        <div class="bar under">
+          <label class="pick">Arrange by
+            <select id="order"><option value="chg">24h price change</option><option value="oic">24h change in open positions</option><option value="fund">Who pays funding</option></select>
+          </label>
+          <button type="button" class="btn ghost small" id="surprise" data-cur="Spin" data-copy="radar.spin">Find me a coin</button>
+        </div>
+      </div>
+      <aside class="panel" id="panel" aria-live="polite" aria-label="Selected coin"></aside>
+    </section>
+  </div>
+
+  <section class="read act" id="read" data-z="0">
+    <div class="pin"><div class="wrap rgrid">
+      <div class="rtext">
+        <h2 data-copy="read.h2">What does this number reveal?</h2>
+        <p class="gline"><span class="gnum" id="gnum">0.03x</span><span class="gzone" id="gzone">Calm</span></p>
+        <p class="gsay" id="gsay">$3M of open bets on a $100M coin</p>
+        <ol class="steps">
+          <li class="on"><b data-copy="read.calm.title">Under 0.25x, Calm</b><span data-copy="read.calm.text">Leverage is small for the coin's size. Price moves are less driven by leveraged bets.</span></li>
+          <li><b data-copy="read.heating.title">0.25x to 0.8x, Heating up</b><span data-copy="read.heating.text">More traders are piling in. Check who pays funding before you follow the crowd.</span></li>
+          <li><b data-copy="read.casino.title">Over 0.8x, Crowded</b><span data-copy="read.casino.text">Open positions rival the coin's market cap. One sharp move can force traders out.</span></li>
+        </ol>
+      </div>
+      <div class="mini" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+    </div></div>
+  </section>
+
+  <section class="band act" id="survive">
+    <div class="wrap two">
+      <div class="ctl">
+        <h2 data-copy="lev.h2">How many trades would survive?</h2>
+        <p data-copy="lev.text">Imagine opening a trade on every coin 24 hours ago. Drag the leverage to see how many would be wiped out.</p>
+        <div class="seg" id="side" role="group" aria-label="Trade direction"><button type="button" data-d="1" aria-pressed="true">Long</button><button type="button" data-d="-1" aria-pressed="false">Short</button></div>
+        <div class="lev"><label for="lev">Leverage</label><output id="levOut" for="lev">20x</output></div>
+        <input type="range" id="lev" min="0" max="100" value="60" data-cur="Drag">
+        <p class="score" id="score"></p>
+        <button type="button" class="btn ghost small" id="shareLev">Share this on X</button>
+        <p class="fine">A trade counts as wiped out when price moved against it by 1 divided by the leverage. Fees and margin rules would close it a little sooner.</p>
+      </div>
+      <div class="tiles" id="tiles" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="wrap game act" id="game">
+    <div class="gamehead"><h2 data-copy="game.h2">Which coin is more crowded?</h2>
+    <p data-copy="game.text">Pick the coin with bigger leveraged bets for its size. Answer fast, save your lives and build a streak.</p></div>
+    <div class="ghud"><span class="lives" id="lives" role="img" aria-label="3 lives left"><i></i><i></i><i></i></span><span class="gscore"><b id="gscore">0</b> points</span><span class="gmult" id="gmult">x1</span><span class="timer" aria-hidden="true"><i id="gtime"></i></span></div>
+    <div class="duel" id="duel"></div>
+    <div class="gamefoot"><p id="gmsg" role="status"></p><div class="acts" id="gact"></div></div>
+  </section>
+
+  <section class="wrap show act" id="share">
+    <div class="frame" data-tilt data-cur="Yours to post"><canvas id="shot" width="1600" height="900" role="img" aria-label="Share card for the selected coin"></canvas></div>
+    <div class="showtext">
+      <h2 data-copy="card.h2">Pick a coin. Share its reading.</h2>
+      <p data-copy="card.text">Pick any coin. Its card is ready to post with live numbers and the time.</p>
+      <div class="chips" id="hot" role="group" aria-label="Hottest coins right now"></div>
+      <div class="acts"><button type="button" class="btn gold" id="shotSave">Save the image</button><button type="button" class="btn ghost" id="shotPost">Share on X</button><button type="button" class="btn ghost" id="shotLink">Copy link</button></div>
+    </div>
+  </section>
+
+  <section class="desk act" id="desk">
+    <div class="wrap">
+      <div class="deskhead">
+        <span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path class="shackle" d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
+        <div><h2 data-copy="desk.h2">The Desk</h2><p id="deskSub">The trades I'd take from these readings.</p></div>
+      </div>
+      <p class="rules" data-copy="desk.rules">Every note is a spot buy or 1x trade. Each has an entry zone, the level that proves me wrong, targets and a time frame. This is my market read, not financial advice.</p>
+      <div class="deskgrid">
+        <div class="notes" id="notes"></div>
+        <div class="gate" id="gate">
+          <h3 data-copy="desk.gate.h3">Want to see inside The Desk?</h3>
+          <ol class="how3">
+            <li><b data-copy="desk.step1">Sign up with my Bybit or CoinSwitch link</b>
+              <span class="acts"><a class="btn gold small" href="https://partner.bybit.com/b/97103" target="_blank" rel="noopener sponsored">Bybit</a><a class="btn ghost small" href="https://coinswitch.co/pro/signup?code=BLOCKBULL" target="_blank" rel="noopener sponsored">CoinSwitch</a></span></li>
+            <li><b data-copy="desk.step2">Send me your exchange UID</b>
+              <form id="claim" class="fields">
+                <label class="vh" for="cex">Exchange</label><select id="cex"><option>Bybit</option><option>CoinSwitch</option></select>
+                <label class="vh" for="cuid">Your UID on that exchange</label><input id="cuid" placeholder="Your UID" inputmode="numeric" autocomplete="off">
+                <label class="vh" for="ctg">Your Telegram or X username</label><input id="ctg" placeholder="Telegram or X username" autocomplete="off" autocapitalize="none" spellcheck="false">
+                <button type="submit" class="btn ghost small">Request my code</button>
+              </form><p class="msg" id="claimMsg" role="status"></p></li>
+            <li><b data-copy="desk.step3">I'll send your code to open The Desk</b>
+              <form id="unlock" class="fields one"><label class="vh" for="code">Your Desk code</label><input id="code" placeholder="BULL-XXXXX-XXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit" class="btn gold small">Open the Desk</button></form><p class="msg" id="gateMsg" role="status"></p></li>
+          </ol>
+          <p class="fine" data-copy="desk.disclosure">I earn a commission when you sign up through my links. It costs you nothing extra. I use your UID only to check your sign-up and send your code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap list act" id="table">
+    <div class="listhead"><h2 data-copy="table.h2">All 120 coins</h2><p data-copy="table.text">Tap a heading to sort. Tap a coin to see its radar view.</p></div>
+    <div class="scroll"><table><thead><tr>
+      <th scope="col"><button type="button" data-k="s">Coin</button></th>
+      <th scope="col"><button type="button" data-k="px">Price</button></th>
+      <th scope="col"><button type="button" data-k="chg">24h</button></th>
+      <th scope="col"><button type="button" data-k="r"><span class="lg">Positions vs market cap</span><span class="sm">Ratio</span></button></th>
+      <th scope="col"><button type="button" data-k="oi">Open positions</button></th>
+      <th scope="col"><button type="button" data-k="mc">Market cap</button></th>
+      <th scope="col"><button type="button" data-k="oic">Positions, 24h</button></th>
+      <th scope="col"><button type="button" data-k="fund">Funding</button></th>
+    </tr></thead><tbody id="rows"></tbody></table></div>
+    <button type="button" class="btn ghost" id="more">Show all coins</button>
+  </section>
+
+  <section class="band join act">
+    <div class="wrap jgrid">
+      <div><p class="big" data-copy="join.h">Want to know what I'm watching?</p><p data-copy="join.text">I share the setups I'm watching, plus the outcome. Wins and losses.</p></div>
+      <div class="jact"><a class="btn gold" href="https://t.me/blocknbull" target="_blank" rel="noopener" data-copy="join.cta">Join the free Telegram</a><a class="text" href="/start/">New to crypto? Start here</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Open positions add up Binance, Bybit, OKX, Bitget and Hyperliquid, one side counted. Sites that track more exchanges show higher totals. Market cap uses circulating supply from CoinMarketCap through Binance, and coins where CoinGecko disagrees by more than 15% are marked.</p>
+  <p>Educational only, not financial advice. Crypto products are unregulated and can be highly risky. There may be no regulatory recourse for any loss from such transactions.</p>
+  <p class="end"><span>© 2027 Block &amp; Bull</span><a href="https://x.com/blocknbull" target="_blank" rel="noopener">X</a><a href="https://instagram.com/blocknbull" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/blocknbull" target="_blank" rel="noopener">Telegram</a></p>
+</footer>
+<canvas class="fxc" id="fxc" aria-hidden="true"></canvas>
+<div class="cur" id="cur" aria-hidden="true"><span></span></div>
+<div class="toast" id="toast" role="status"></div>
+<noscript><style>.scope,#survive,.game,.show,.desk,.list,.hud,.mini,.gline,.gsay{display:none}</style><p class="wrap">The live radar needs JavaScript. The rules for reading it are above.</p></noscript>
+</body>
+</html>
