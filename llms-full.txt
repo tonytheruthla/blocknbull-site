@@ -1,6 +1,6 @@
 # Block & Bull: full text of guides and explainers
 
-Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2026-12-27.
+Source: https://blocknbull.xyz/ . Educational content, not financial advice. Generated 2027-01-02.
 
 
 ---
@@ -120,9 +120,9 @@ Leverage trading, explained
 and
 crypto scams in India: the 7 patterns
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -163,7 +163,7 @@ Crypto is high-risk and volatile. It is safer when you use a registered exchange
 
 ## Crypto Scams in India: The 7 Patterns and How to Report Them (2026)
 URL: https://blocknbull.xyz/crypto-scams-india/
-Updated: 2026-12-21
+Updated: 2027-01-02
 
 Crypto Scams in India: The 7 Patterns and How to Report Them (2026)
 Short answer:
@@ -241,9 +241,9 @@ for how to keep long-term holdings away from these risks.
 The tell:
 free money for connecting a wallet, or any page that asks for your recovery words.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -263,6 +263,10 @@ Report the Telegram or WhatsApp accounts and groups inside the app, so others ar
 Ignore "recovery" offers.
 Anyone who contacts you promising to get your crypto back for a fee is very likely running the same scam a second time. Real recovery goes through police and the courts.
 The Home Ministry says the 1930 reporting system had helped save more than ₹11,000 crore across more than 32 lakh complaints by mid-2026. Not every rupee reaches victims, but reporting fast clearly matters.
+New from 1 January 2027:
+if you were tricked into a UPI, card or bank payment of up to ₹50,000, RBI rules may get you 85% of the loss back, up to ₹25,000. You must report to your bank and 1930 within 5 calendar days, and your bank decides if the case is genuine. Crypto sent from a wallet is not a bank payment. See the
+UPI fraud refund rules
+.
 How to check any crypto group or app in 60 seconds
 Is the platform registered?
 Exchanges serving Indians must register with FIU-IND. Bybit and Binance are registered; a random app from a link is not. See
@@ -404,9 +408,9 @@ Stopping or selling after a 40% fall is how a SIP turns into a loss. Review once
 Track every buy for tax.
 Each SIP purchase is a separate lot with its own cost. Download your history every financial year.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -628,9 +632,9 @@ Check the first and last characters of the address on the device screen before y
 Keep only your trading money on the exchange.
 Top it up from the cold wallet when you need it.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -720,9 +724,9 @@ The seller confirms, the exchange releases the USDT from escrow, and it appears 
 Move it where you need it.
 Transfer from the funding wallet to your spot wallet to trade, or keep it as is.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -847,9 +851,9 @@ Date, amount, price in rupees. You report each sale in Schedule VDA.
 Review once a quarter, not once an hour.
 Check your allocation, not the price.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -964,9 +968,9 @@ Volume is how much was traded. A break with high volume is usually taken more se
 Decide where you'd be wrong.
 Before any trade, pick the price that proves your idea wrong, and how much you can afford to lose if it gets there.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -1063,9 +1067,9 @@ Decide how much to add each month and what to hold. Our
 how to invest in crypto guide
 covers allocation and monthly buying.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -1187,9 +1191,9 @@ Keep the bank's transfer advice, trade confirmations, exchange rates and TCS ent
 Report it in your ITR.
 Declare the account and holding in Schedule FA even if you didn't sell anything.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -1243,13 +1247,13 @@ This is general information, not investment, tax or legal advice.
 
 ---
 
-## Is Crypto Legal in India? The 2026 Answer, With Dates
+## Is Crypto Legal in India? The 2027 Answer, With Dates
 URL: https://blocknbull.xyz/is-crypto-legal-in-india/
-Updated: 2026-12-27
+Updated: 2027-01-02
 
-Is Crypto Legal in India? The 2026 Answer, With Dates
+Is Crypto Legal in India? The 2027 Answer, With Dates
 Short answer:
-Yes. Buying, holding and selling crypto is legal in India in 2026. It is not legal tender, so you cannot pay for things with it as money, and it is taxed at a flat 30% plus 4% cess on gains, with 1% TDS on transfers above a yearly threshold. The one rule that decides whether
+Yes. Buying, holding and selling crypto is legal in India in 2027. It is not legal tender, so you cannot pay for things with it as money, and it is taxed at a flat 30% plus 4% cess on gains, with 1% TDS on transfers above a yearly threshold. The one rule that decides whether
 your
 crypto is safe to hold here: use an exchange registered with FIU-IND, India's anti-money-laundering regulator.
 There is no single "crypto law" yet. What India has instead is a set of rules that, put together, make crypto a legal but tightly watched asset. Here is each piece, with the date it arrived.
@@ -1284,8 +1288,8 @@ Same 30% tax and 1% TDS, new section numbers
 9 September 2026
 FIU-IND ordered 15 unregistered offshore platforms blocked, including WEEX and BloFin
 Do not use these from India
-16 December 2026
-Parliament's Standing Committee on Finance adopted its draft report on crypto. Its chairman said full legalisation now would be a "very wrong step"
+29 December 2026
+Parliament's Standing Committee on Finance presented its crypto report. It said India is not yet ready for a full crypto rulebook, and asked for the 30% tax and 1% TDS to be studied
 Nothing changes for you today. It is advice to the government, not a law
 What is allowed and what is not
 Allowed:
@@ -1298,15 +1302,18 @@ Using crypto as legal tender. Shops do not have to accept it, and there is no le
 Using exchanges that FIU-IND has ordered blocked. If an unregistered platform is cut off, getting your money out can become very hard.
 Skipping tax. Exchanges report your transactions, and the 1% TDS creates a record against your PAN.
 Is crypto going to be banned in India?
-Nobody can promise anything about future policy, but here is where things stand on 27 December 2026. No crypto bill, for or against, is on the government's list for Parliament's Winter Session (21 to 30 December). A government discussion paper on crypto policy has been expected since 2024 and has been delayed repeatedly.
-What the December 2026 panel report means.
-On 16 December, Parliament's Standing Committee on Finance adopted its draft report on virtual digital assets. Headlines said it "opposes legalising crypto", which confuses many people. Three points help:
+Nobody can promise anything about future policy, but there is no ban on the table as of 2 January 2027. On 29 December 2026 the junior finance minister, Pankaj Chaudhary, told the Rajya Sabha that the government does not propose a comprehensive regulatory framework for crypto exchanges. So the current setup continues: taxed, tracked, and not fully regulated.
+What the December 2026 panel report says.
+The same day, Parliament's Standing Committee on Finance presented its 46th report, "A Study on Virtual Digital Assets (VDAs) and Way Forward". Headlines said India is "not ready to legalise" crypto, which confuses many people. Here is what it means:
 It did not make crypto illegal.
-You can still buy, hold and sell. The panel's view is that India should build stronger supervision before giving crypto formal recognition.
-It reportedly wants the tax reviewed.
-Press reports say it asked for a time-bound study of whether the 30% tax and 1% TDS push traders to offshore platforms. The rates have not changed.
-It is not final or public yet.
-On 21 December the report was still waiting to be presented in Parliament, so its exact wording may differ from press reports.
+You can still buy, hold and sell. The panel said India is not yet prepared for a full crypto rulebook. Its advice does not bind the government.
+It wants the tax studied, not cut.
+It asked the tax board (CBDT) to assess how the 30% tax and 1% TDS affect compliance and push traders offshore. After that, the government may look at changing the TDS rate or threshold. Nothing has changed yet.
+It wants better protection for users.
+Its suggestions include keeping customer coins separate from the exchange's own money, a yearly security audit, a standard risk warning, and no accounts for under-18s.
+It wants more tracking.
+It suggested adding crypto transactions to your Annual Information Statement (AIS), and sharing data with other countries on Indians who use offshore platforms.
+One number worth knowing: the panel was told that nine of the 54 registered providers were out of operation or closed. Being registered doesn't mean a platform is still running, so check both.
 The RBI remains sceptical of private crypto and is pushing its own digital rupee (e₹), which has been in pilot since December 2022.
 The direction since 2022 has been
 tax it, track it, and register the platforms
@@ -1327,19 +1334,21 @@ See the
 September 2026 blocked list
 .
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
 Outside India
 The rules above are India-specific. In most countries crypto is legal to own, but tax and exchange licensing differ. Check your own country's tax authority before you buy.
 Frequently asked questions
-Is crypto legal in India in 2026?
+Is crypto legal in India in 2027?
 Yes. You can legally buy, hold and sell crypto in India. It is taxed at 30% plus cess on gains, it is not legal tender, and exchanges serving Indian users must be registered with FIU-IND.
 Did Parliament's panel make crypto illegal in December 2026?
-No. The Standing Committee on Finance adopted a draft report on 16 December 2026 advising against full legalisation for now. It is a recommendation, not a law. Buying, holding and selling crypto remains legal and taxed.
+No. The Standing Committee on Finance presented a report on 29 December 2026 saying India is not yet ready for a full crypto framework. It is a recommendation, not a law. Buying, holding and selling crypto remains legal and taxed.
+Will the 30% crypto tax be reduced in 2027?
+Nothing has been announced. In December 2026 a parliamentary panel asked the tax board to study the effect of the 30% tax and 1% TDS. Until the law changes, both still apply.
 Is Bitcoin banned in India?
 No. Bitcoin is not banned. The 2018 RBI banking restriction was struck down by the Supreme Court on 4 March 2020, and Bitcoin has been taxed as a Virtual Digital Asset since April 2022.
 Is Binance legal in India?
@@ -1347,7 +1356,7 @@ Binance operates in India as a registered reporting entity with FIU-IND (listed 
 Is Bybit legal in India?
 Yes. Bybit Fintech Limited is registered with FIU-IND. It paid a ₹9.27 crore penalty in January 2025 and restored full access for Indian users in September 2025.
 Is crypto regulated by RBI or SEBI?
-Neither regulates crypto directly today. FIU-IND supervises exchanges for anti-money-laundering, and the Income Tax Department taxes gains. A multi-regulator model has been discussed but not enacted.
+Neither regulates crypto directly today. FIU-IND supervises exchanges for anti-money-laundering, and the Income Tax Department taxes gains. On 29 December 2026 the government told Parliament it does not propose a comprehensive framework.
 Can I go to jail for holding crypto in India?
 No. Holding crypto is legal. Legal trouble comes from evading tax, laundering money, or running unregistered businesses, not from owning crypto through a registered exchange and paying tax.
 Sources
@@ -1356,9 +1365,8 @@ Ministry of Finance, PMLA notification bringing VDA service providers under the 
 Ministry of Finance answer to Lok Sabha Unstarred Question No. 5805, 30 March 2026 (54 registered providers as of 9 March 2026)
 FIU-IND orders: Binance penalty (19 June 2024), Bybit penalty (31 January 2025)
 Press Information Bureau release on 15 offshore platforms, 9 September 2026
-ANI: Finance panel adopts VDA report, 16 December 2026 (chairman's statement)
-crypto.news, citing PTI, The Economic Times and The Times of India: panel report and tax review, 17 December 2026
-The Crypto Times: no crypto bill listed for the Winter Session, 21 December 2026
+IANS via Free Press Journal: the panel's report submitted to Parliament, 29 December 2026
+Bitcoin Magazine, quoting the report via The Hindu, Business Standard and Reuters, 29 December 2026 (tax review, user protection, nine of 54 providers closed, minister's Rajya Sabha reply). We have not read the full report ourselves
 
 
 ---
@@ -1430,9 +1438,9 @@ explains wallets.
 Track every trade for tax.
 Selling USDT for more rupees than you paid is a taxable gain. Keep every order ID.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -1600,9 +1608,9 @@ If you ever try them, read the
 leverage guide
 first and use money you can lose.
 Open an account on a registered exchange
-Bybit and Binance are both registered with FIU-IND and serve Indian users through P2P with UPI. Pick one, finish KYC, and start small.
+Bybit and CoinSwitch are both registered with FIU-IND. On Bybit you buy through P2P with UPI. CoinSwitch PRO takes rupee deposits, but its FAQ says it does not support crypto withdrawals right now, so choose Bybit if you plan to move coins to your own wallet. Finish KYC and start small.
 Open a Bybit account
-Open a Binance account
+Open a CoinSwitch account
 Referral links: we may earn a commission if you sign up, at no cost to you. Crypto is high-risk; you can lose all the money you put in. Not financial advice. Stuck? Ask in our free
 Telegram community
 .
@@ -1734,98 +1742,111 @@ Income Tax Department, "Taxation of Virtual Digital Asset" (Jan 2026).
 
 ---
 
-## Missed Your ITR? File Before 31 December: A Checklist for Crypto Traders (2026)
+## Missed the 31 December ITR Deadline? What Crypto Traders Can Do Now (2027)
 URL: https://blocknbull.xyz/belated-itr-crypto-india/
-Updated: 2026-12-22
+Updated: 2027-01-02
 
-Missed Your ITR? File Before 31 December: A Checklist for Crypto Traders (2026)
+Missed the 31 December ITR Deadline? What Crypto Traders Can Do Now (2027)
 Short answer:
-If you missed the July deadline for last year's income tax return (AY 2026-27), you can still file a late "belated" return until
-31 December 2026
-. The late fee is ₹5,000 if your total income is above ₹5 lakh, or ₹1,000 if it is ₹5 lakh or less. You also pay 1% a month interest on any tax still due. After 31 December, someone who never filed can only file an updated return (ITR-U), which adds 25% to 70% extra tax and can't claim a refund. If you sold crypto, the 1% TDS on those sales is already in your AIS against your PAN, so report the trades in Schedule VDA before you file. This is not tax advice: check incometax.gov.in or talk to a CA.
+The last date for a late ("belated") return for AY 2026-27 was 31 December 2026, and it has passed. If you
+never filed
+, your remaining route is an
+updated return (ITR-U)
+. It adds 25% extra on your tax and interest if you file by 31 March 2028, and it can't be used to claim a refund. If you
+did file but left crypto out
+, you can still file a
+revised return until 31 March 2027
+, with a fee of ₹1,000 or ₹5,000. This is not tax advice: check incometax.gov.in or talk to a CA.
 Our full guide to
 crypto tax and Schedule VDA
-covers rates and forms. This page covers the deadline that matters right now.
-The dates for AY 2026-27
-What
-Who it is for
-Last date
-Original return
-Most salaried people and non-audit individuals
-31 July 2026 (passed)
-Belated return
-Anyone who did not file on time
-31 December 2026
-Revised return
-Anyone who filed but needs to fix a mistake
-31 March 2027 (extended in Budget 2026)
-Updated return (ITR-U)
-Last resort after the windows close
-Later, with 25% to 70% extra tax
+covers rates and forms. This page covers what you can do after the deadline.
 AY 2026-27 means income earned from 1 April 2025 to 31 March 2026.
-What filing late costs
-Late fee:
-₹5,000 if your total income is above ₹5 lakh, ₹1,000 if it is ₹5 lakh or less. The portal adds it automatically.
-Interest:
-1% a month on any tax you still owe, counted from the original due date. Paying the tax now stops it growing.
-Lost benefits:
-you can't carry forward business losses from a late return, and you may lose the option to use the old tax regime if you had to choose it by the due date.
-Why crypto traders should check their AIS first
-Your
+Which return can you still file?
+Your situation
+What to file
+Last date
+Extra cost
+You never filed for AY 2026-27
+Updated return (ITR-U)
+48 months from the end of the assessment year
+25% to 70% extra on tax and interest, plus the late fee
+You filed, but left out crypto or made a mistake
+Revised return
+31 March 2027
+₹1,000 if total income is up to ₹5 lakh, ₹5,000 above that
+You filed everything correctly
+Nothing
+Not applicable
+None
+What does ITR-U cost?
+The extra tax depends on how long you wait. It is charged on your
+tax plus interest
+, not on your income.
+If you file ITR-U for AY 2026-27 by
+Extra tax
+31 March 2028
+25%
+31 March 2029
+50%
+31 March 2030
+60%
+31 March 2031
+70%
+Example:
+your unpaid tax and interest come to ₹10,000. The extra tax at 25% is ₹2,500, so you pay ₹12,500, plus the late filing fee.
+Interest also keeps growing each month, so filing early in the 25% window is cheaper than filing late in it.
+What ITR-U can't do
+It can't claim a refund, or make an earlier refund bigger.
+It can't reduce the tax you already declared.
+It can't report a loss. The one exception is reducing a loss you declared on time.
+You can file it only once for each year, and you can't revise it.
+This matters for crypto traders. If 1% TDS was cut on your sales and it was more than the tax you owed, the normal way to get it back was a return filed by 31 December. ITR-U won't get you that refund. If a genuine reason stopped you from filing, ask a CA whether you can apply to the tax department for the delay to be excused.
+Why crypto traders should not ignore this
+When you sell crypto in India, 1% TDS (tax deducted at source) is cut above the yearly limit and reported against your PAN. It shows up in your
 AIS
-(Annual Information Statement) is the tax department's record of your income and transactions. When you sell crypto in India, 1% TDS (tax deducted at source) is cut above the yearly limit, and that TDS is reported against your PAN. It shows up in your AIS and Form 26AS.
-That matters because mismatches between your return and your AIS are one of the most common reasons people get tax notices. If your AIS shows crypto TDS and your return has no Schedule VDA, the mismatch is obvious.
-Crypto is a "virtual digital asset" (VDA). Gains are taxed at
+(Annual Information Statement) and Form 26AS. So the tax department can already see that you traded.
+Crypto gains are taxed at
 30% plus 4% cess
 .
 Report every sale in
 Schedule VDA
-, with the date you bought, the date you sold, the cost and the sale value.
-Crypto
-losses can't be set off
-against salary or other income, and can't be carried forward.
-The TDS already deducted counts towards your tax, so claim it in the return.
-How to file a belated return, step by step
+.
+Crypto losses can't be set off against other income or carried forward.
+If a reassessment notice reaches you first, ITR-U costs a further 10%.
+How to fix it, step by step
+Check whether you filed.
+Log in to incometax.gov.in and look at your filed returns for AY 2026-27. A return you never e-verified counts as not filed.
 Download your AIS and Form 26AS.
-Log in to incometax.gov.in and check every entry, including crypto TDS, bank interest and dividends.
-Pull your exchange reports.
-Download the tax or trade report for April 2025 to March 2026 from each exchange you used. Match the TDS figures to your AIS.
-Work out your tax and pay it first.
-Subtract TDS and any advance tax, then pay the rest plus the late fee and interest as self-assessment tax. Keep the challan.
-Pick the right form.
-Most people with crypto gains file ITR-2. If you report crypto as business income, it is ITR-3. Our
-Schedule VDA guide
-explains the difference.
-Fill Schedule VDA and file before 31 December.
-The portal marks a late return as a belated return.
+Look for crypto TDS, bank interest and dividends.
+Pull your exchange reports
+for April 2025 to March 2026 and match them to your AIS.
+Pick the route.
+Filed already: revised return by 31 March 2027. Never filed: ITR-U.
+Work out the tax and pay it first.
+Include interest, the fee, and the extra tax if it is ITR-U. Keep the challan.
+Fill Schedule VDA
+in ITR-2, or ITR-3 if you report crypto as business income.
 E-verify within 30 days.
-Aadhaar OTP is quickest. An unverified return counts as not filed.
-What if you already filed but left crypto out?
-You don't need a belated return. File a
-revised return
-with the crypto trades added. The window for AY 2026-27 runs to 31 March 2027. Sources differ on whether a fee applies between January and March, so check the portal, or ask a CA, before you rely on it.
-What we don't know
-Most of the dates and fees here come from tax-practitioner guides published in October to December 2026, not from a CBDT notice we have read directly. Always confirm the current rules on incometax.gov.in before you file.
+Aadhaar OTP is quickest.
 Frequently asked questions
-What is the last date to file a belated ITR for AY 2026-27?
-31 December 2026. After that, someone who never filed can only file an updated return (ITR-U), which carries extra tax and can't claim a refund.
-What is the late fee for filing ITR after the due date?
-₹5,000 if your total income is above ₹5 lakh, and ₹1,000 if it is ₹5 lakh or less, plus interest of 1% a month on any unpaid tax.
-Do I need to report crypto in my ITR?
-Yes. Crypto is a virtual digital asset. Gains are taxed at 30% plus cess and must be reported in Schedule VDA. The 1% TDS on your sales already appears in your AIS against your PAN.
-Where can I see the crypto TDS deducted on my trades?
-In your Annual Information Statement (AIS) and Form 26AS on incometax.gov.in. Match these with the tax reports from your exchange.
-Can I set off crypto losses against my salary?
-No. Crypto losses can't be set off against salary or any other income, and they can't be carried forward to later years.
+Can I still file my ITR for AY 2026-27 after 31 December 2026?
+Not as a belated return. If you never filed, you can file an updated return (ITR-U), which adds 25% to 70% extra on your tax and interest.
 I filed my ITR but forgot to include crypto. What should I do?
-File a revised return with the crypto trades in Schedule VDA. For AY 2026-27 the revised return window runs to 31 March 2027.
-What happens if I don't e-verify my ITR?
-If you don't e-verify within 30 days, the return is treated as not filed. Aadhaar OTP is the quickest way to verify.
+File a revised return with the crypto trades in Schedule VDA by 31 March 2027. From 1 January 2027 it carries a fee of ₹1,000 if your total income is up to ₹5 lakh, or ₹5,000 above that.
+Can I get my crypto TDS refund with ITR-U?
+No. An updated return can't be used to claim a refund.
+How long do I have to file ITR-U?
+Up to 48 months from the end of the assessment year. For AY 2026-27 that is 31 March 2031, but the extra tax rises each year.
+Was the 31 December 2026 deadline extended?
+We found no extension for belated returns as of 2 January 2027. Check incometax.gov.in for any new notice.
+Will the tax department know about my crypto trades?
+Probably. Registered exchanges cut 1% TDS above the yearly limit and report it against your PAN, so it appears in your AIS.
 Sources
-Upstox: "10 financial changes in December 2026" (30 November 2026), on the 31 December belated and revised deadline and the late fee.
-TaxGst.in: "Missed the ITR deadline? Belated return till 31 December 2026, revised return till 31 March 2027" (17 October 2026).
+Kunal Darwani & Company, Chartered Accountants: belated and revised returns for AY 2026-27 (5 October 2026), and updated return rules (8 December 2026).
+TaxGuru: "Missed 31 December Deadlines? Belated, Revised & Updated Return for AY 2026-27" (8 December 2026).
 Income Tax Department e-filing portal: incometax.gov.in (AIS, Form 26AS, e-verification).
-This article is general information, not tax advice. Talk to a qualified CA about your situation.
+These are practitioner guides. We have not read the sections of the Act directly, so confirm your own case on the portal or with a CA.
+This article is general information, not tax advice.
 
 
 ---
@@ -2849,7 +2870,7 @@ Kraken ticker and daily candles for bitcoin prices, checked 29 October 2026
 
 ## Crypto Tax India 2026: How to File Schedule VDA (Even If You Missed July 31)
 URL: https://blocknbull.xyz/crypto-tax-india-schedule-vda/
-Updated: 2026-08-10
+Updated: 2027-01-02
 
 Crypto Tax India 2026: How to File Schedule VDA (Even If You Missed July 31)
 Crypto gains in India are taxed at a flat 30% plus 4% cess under Section 115BBH, reported in a dedicated
@@ -2912,14 +2933,16 @@ not
 extended it. Here's what that actually costs you, and what to do next.
 If you have unpaid tax:
 Section 234A adds 1% monthly interest on the outstanding amount, calculated from 1 August until the day you actually file. Section 234F adds a late fee on top — up to ₹5,000, reduced to ₹1,000 if your total income is ₹5 lakh or less. If no tax is actually owed (say, TDS already covered your full liability), the 234A interest doesn't apply — only the 234F fee does.
-What you can still do:
-file a
+The belated window has closed.
+For AY 2026-27 a
 belated return
-any time before 31 December 2026. It's a real, valid ITR — just with the fee and interest above attached, and with one real cost: any losses you'd otherwise be entitled to carry forward (on non-VDA capital assets — VDA losses were never carry-forward eligible anyway) are forfeited if filed late.
-If you're past 31 December next year too:
-your only route becomes an
+could be filed until 31 December 2026. It was a real, valid ITR — just with the fee and interest above attached, and with one real cost: any losses you'd otherwise be entitled to carry forward (on non-VDA capital assets — VDA losses were never carry-forward eligible anyway) are forfeited if filed late.
+If you never filed and it is now past 31 December:
+your only route is an
 Updated Return (ITR-U)
-under Section 139(8A), filable within 24 months of the relevant assessment year, with additional penalties layered on top. It exists specifically so a missed or incorrect filing doesn't become permanent — but it's the expensive, last-resort path, not a substitute for filing on time.
+under Section 139(8A), filable within 48 months from the end of the relevant assessment year, with 25% to 70% additional tax on top. If you did file and need to fix a mistake, a revised return for AY 2026-27 is open until 31 March 2027, with a fee. See
+what to do after the deadline
+. It exists specifically so a missed or incorrect filing doesn't become permanent — but it's the expensive, last-resort path, not a substitute for filing on time.
 If you're an ITR-3 filer — business or professional crypto income — you still have until
 31 August 2026
 for non-audit cases. That's roughly three weeks from today. Use them.
@@ -2973,7 +2996,7 @@ defective
 , which in practice is treated close to not having filed at all until you correct and resubmit it. Beyond that: scrutiny notices, reassessment, and in serious or repeated cases, prosecution for tax evasion are all live possibilities, especially now that exchange-side reporting is tightening under the Budget 2026 changes above.
 If you've already under-reported in a prior year, an
 Updated Return (ITR-U)
-under Section 139(8A) lets you fix it within 24 months of the relevant assessment year — with additional penalties, but before it becomes a bigger problem.
+under Section 139(8A) lets you fix it within 48 months from the end of the relevant assessment year — with 25% to 70% additional tax, but before it becomes a bigger problem.
 Frequently asked questions
 Do I owe crypto tax if I only bought and held, never sold?
 No. Tax triggers on transfer — selling, swapping, or spending. Buying and holding creates no taxable event, though you should still keep records of your acquisition cost for whenever you eventually do transfer.
@@ -2984,7 +3007,7 @@ No. It's a prepayment withheld at the point of transaction and credited against 
 Which ITR form do I use if I only trade occasionally alongside a salaried job?
 ITR-2, as long as you have no business or professional crypto income. ITR-1 and ITR-4 cannot report VDA income at all, regardless of your other income sources.
 I missed the 31 July deadline — is my only option to wait until next year?
-No. File a belated return any time before 31 December 2026, with the Section 234F late fee (and Section 234A interest, if tax is actually owed) attached. It's a real, valid filing — just a more expensive one than filing on time would have been.
+The belated return window for AY 2026-27 closed on 31 December 2026. If you never filed, you can file an updated return (ITR-U) with 25% to 70% additional tax, but it can't claim a refund. If you filed and need to fix a mistake, a revised return is open until 31 March 2027, with a fee.
 Does the new Budget 2026 penalty apply to me as an individual investor?
 Not directly — it targets exchanges and reporting entities, not individual taxpayers. Its practical effect on you is that the data the tax department already has about your transactions is becoming more complete, making mismatches between your filing and your AIS more likely to be caught.
 Do airdrops and staking rewards get taxed the same as trading profits?
@@ -4141,7 +4164,7 @@ Income Tax Act, Section 115BBH and Section 194S, Income Tax Department
 
 ## The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 URL: https://blocknbull.xyz/rbi-rate-decision-october-2026-explained/
-Updated: 2026-12-27
+Updated: 2027-01-02
 
 The RBI Decides on Wednesday: What a Repo Rate Change Does to Your Money (October 2026)
 Published 3 October 2026 · India TradFi
@@ -4363,6 +4386,109 @@ What Is the Minimum Amount Needed to Start Investing in Crypto in India? — Cry
 This pillar's own
 crypto-tax-india-schedule-vda
 (30%/4% cess/1% TDS figures reused, not re-derived)
+
+
+---
+
+## UPI Fraud Refund Rules From 1 January 2027: How to Get Up to ₹25,000 Back
+URL: https://blocknbull.xyz/upi-fraud-refund-rules-2027/
+Updated: 2027-01-02
+
+UPI Fraud Refund Rules From 1 January 2027: How to Get Up to ₹25,000 Back
+Short answer:
+For payments made on or after 1 January 2027, RBI rules let victims of small online fraud claim
+85% of their loss, up to ₹25,000
+, even if they were tricked into sharing an OTP. The total loss must be ₹50,000 or less, you must report it to
+both your bank and 1930 within 5 calendar days
+, your bank must find the case genuine, and you can claim only once in your lifetime. From the same date, banks can also stop SMS alerts for payments up to ₹500, so check that your email address is correct in your bank app.
+What changed on 1 January 2027
+Rule from 1 January 2027
+SMS for payments above ₹500
+Mandatory and instant
+SMS for payments up to ₹500
+Your bank decides. If it sends one, it must be free
+Email alerts
+Mandatory for every payment, if the bank has your email address
+Who proves fault
+The bank must prove the customer was at fault
+Time to answer a complaint
+45 days at most, or 60 if the money went abroad
+Small fraud relief
+85% of the loss, up to ₹25,000, once in a lifetime
+These rules cover UPI, cards and other electronic payments. They do not add a charge to UPI payments.
+How much money can you get back?
+It depends on who was at fault.
+The bank was at fault.
+You lose nothing, and the payment is reversed. This includes the bank failing to send a mandatory alert.
+Nobody at your end or the bank was at fault
+, for example a payment app was breached. You lose nothing if you tell the bank within 5 calendar days. After that, the bank's own policy decides.
+You were tricked
+, for example you shared an OTP or installed a fake app. This is where the new relief applies.
+You lost
+You could get
+₹5,000
+₹4,250
+₹20,000
+₹17,000
+₹29,412 to ₹50,000
+₹25,000 (the maximum)
+More than ₹50,000
+Nothing under this relief
+If some of your money is recovered, the 85% is worked out on what is still missing.
+The conditions
+You are an individual or a sole proprietor.
+The total loss is ₹50,000 or less.
+You reported it to your bank
+and
+to 1930 or cybercrime.gov.in within 5 calendar days.
+Your bank finds the case genuine.
+You have never claimed this relief before, from any bank. For a joint account, only one holder can claim.
+The fraud happened within one year of 1 January 2027.
+What to do if you are scammed
+Call your bank straight away
+and ask it to block further payments. Any money lost after you report is the bank's loss, not yours.
+Call 1930
+or file a complaint at cybercrime.gov.in. Save the complaint number.
+Keep the bank's acknowledgement.
+It must give you a complaint number with the date and time.
+Ask for the compensation form
+if the bank says you were at fault but the case is genuine. Once you submit it, the bank has 5 calendar days to pay.
+Ask for the reason in writing
+if your complaint is rejected. The bank has to give one.
+What your bank is doing about SMS alerts
+According to Outlook Money (28 December 2026):
+HDFC Bank
+planned to stop SMS for UPI payments up to ₹500 from 1 January.
+ICICI Bank
+planned to change its SMS alerts from 7 January.
+Canara Bank
+will still send an SMS for debits above ₹200.
+Other banks may differ, so check your bank's website or app.
+Do these three things today
+Check that your email address and mobile number are correct in your bank app. Not updating them can count as your negligence.
+Turn on app notifications for every payment.
+Save 1930 in your phone, and in your parents' phones.
+Does this cover crypto scams?
+The relief is for fraudulent electronic payments from your bank account or card. If a scammer tricked you into a UPI payment, report it the same way, within 5 days. Whether a particular crypto scam qualifies is for your bank to decide. Crypto sent from a wallet is not a bank payment. Our guide to
+crypto scams in India
+shows the common ones.
+Frequently asked questions
+Will I get my money back if I shared my OTP?
+Possibly part of it. From 1 January 2027 you may get 85% of the loss, up to ₹25,000, if the total loss is ₹50,000 or less and you report to your bank and 1930 within 5 calendar days.
+Is there a charge on UPI payments from 1 January 2027?
+This RBI circular adds no charge to UPI payments. It changes alerts and fraud protection.
+Will I stop getting SMS for UPI payments?
+Only for payments up to ₹500, and only if your bank chooses to stop them. SMS for payments above ₹500 stays mandatory.
+Can I claim the ₹25,000 more than once?
+No. It is once in your lifetime, across all banks.
+What if I report after 5 days?
+You can't claim this relief. If a third party was at fault, your bank's own policy decides. Report anyway, because losses after you report are the bank's.
+Does this cover a fraud that happened in December 2026?
+No. It applies to payments made on or after 1 January 2027. Earlier frauds fall under the older rules.
+Sources
+Reserve Bank of India, Commercial Banks (Responsible Business Conduct) Third Amendment Directions, 2026, RBI/2026-27/167, 24 June 2026. We read this in full. RBI issued matching rules for small finance, payments, regional rural and co-operative banks.
+Outlook Money, 28 December 2026, for the HDFC, ICICI and Canara Bank plans.
+This page is general information, not legal or financial advice.
 
 
 ---
