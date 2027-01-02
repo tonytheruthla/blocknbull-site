@@ -70,6 +70,7 @@ export function initPlay(getC) {
     if (c.fund < -.012) step('shorts', 1, el); if (c.zone === 2 && c.chg > 0) step('green', 1, el); if (c.r < .02) step('calm', 1, el); });
   on('duel', d => { if (d.right) { gain(Math.ceil(d.pts / 2)); step('duel3', d.run, null, true); } if (d.score >= 60) step('score', 1); });
   on('lev', d => { if (onceToday('lev')) gain(15, 'Leverage test. +15 XP', $('#levOut')); if (d.n >= 100) step('wipe', 1, $('#score')); });
+  on('run', d => { if (d.k && onceToday('run')) { const xp = 10 + d.ok * (d.L >= 10 ? 10 : 4); gain(xp, t('toast.run', { xp }), $('#run')); } });
   on('share', () => { if (onceToday('share')) gain(25, 'Thanks for sharing. +25 XP'); });
   on('desk', () => { if (onceToday('desk')) gain(30, '', $('#desk .lock')); });
 }

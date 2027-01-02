@@ -69,6 +69,22 @@ export async function loadBinanceOI(coins, lanes = 8) {
   }));
   if (!good) throw new Error('binance oi');
 }
+// 24 hourly candles a coin, for the survival run: how far price had gone against a long and a short by each hour.
+export async function loadKlines(coins, lanes = 8) {
+  const q = [...coins]; let good = 0;
+  await Promise.all(Array.from({ length: lanes }, async () => {
+    for (let c; (c = q.shift());) {
+      try {
+        const k = await get(`${BN}/fapi/v1/klines?symbol=${c.y}&interval=1h&limit=24`); if (k.length < 12) continue;
+        const op = +k[0][1], dn = [0], up = [0];
+        for (const x of k) { dn.push(Math.max(dn.at(-1), (op - +x[3]) / op)); up.push(Math.max(up.at(-1), (+x[2] - op) / op)); }
+        while (dn.length < 25) { dn.push(dn.at(-1)); up.push(up.at(-1)); }
+        c.k = { dn, up }; good++;
+      } catch (e) { if (good === 0 && q.length < coins.length - lanes * 2) q.length = 0; }
+    }
+  }));
+  if (!good) throw new Error('binance klines');
+}
 export function derive(c) {
   c.oi = Object.values(c.ex).reduce((a, b) => a + (b || 0), 0);
   c.mc = c.sup * c.px;

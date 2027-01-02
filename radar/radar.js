@@ -1,5 +1,5 @@
 import * as D from './data.js';
-import { $, $$, esc, clamp, money, price, pct, ratio, clock, ZN, rad, pos, still, S, emit, store, toast, tweet, buzz } from './kit.js';
+import { $, $$, esc, clamp, money, price, pct, ratio, clock, ZN, rad, pos, still, S, emit, store, toast, tweet, buzz, logo } from './kit.js';
 import { t } from './copy.js';
 import { initFx, burst, floater, segSync } from './fx.js';
 import { initPlay } from './play.js';
@@ -21,10 +21,10 @@ async function boot() {
     C = j.coins.map(c => D.derive({ ...c, x: 0, y_: 0, dx: 0, dy: 0, vx: 0, vy: 0, g: 0 }));
   } catch { $('#status').textContent = "The coin list didn't load. Refresh to try again."; $('#status').className = 'status bad'; $('#panel').textContent = ''; return; }
   $('#names').innerHTML = C.map(c => `<option value="${esc(c.s)}">${esc(c.n)}</option>`).join('');
-  initPlay(() => C); initDesk(s => { const c = C.find(c => c.s === s); if (c) { reveal(c); go($('#hero')); } });
+  initPlay(() => C); initDesk(s => { const c = C.find(c => c.s === s); if (c) { reveal(c); go($('#hero')); } }, s => C.find(c => c.s === s));
   const want = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
   paint(); select(C.find(c => c.s === want) || [...C].sort((a, b) => b.r - a.r)[0]);
-  newGame(); status(); emit('ready');
+  $('#run').textContent = t('lev.run'); newGame(); status(); emit('ready');
   await refresh(true);
   setInterval(() => document.hidden || refresh(false), 30000);
   setInterval(() => document.hidden || refresh(true), 180000);
@@ -54,7 +54,7 @@ function paint() {
   const line = n[2] ? t('live', { n: n[2], total: C.length, ratio: ratio(h.r), coin: `<button type="button" class="inl" data-s="${esc(h.s)}">$${esc(h.s)}</button>` }) : t('live.none', { n: n[1], total: C.length });
   $('#live').innerHTML = n[2] === 1 ? line.replace('coins are', 'coins is') : line;
   $('#hot').innerHTML = top.slice(0, 5).map(c => `<button type="button" data-s="${esc(c.s)}" aria-pressed="${c === sel}"><i class="sw z${c.zone}"></i>${esc(c.s)}<small>${ratio(c.r)}</small></button>`).join('');
-  layout(); tiles(); rows(); segSync($('#zones'));
+  layout(); tiles(); rows(); duelFacts(); segSync($('#zones'));
 }
 $('#live').addEventListener('click', e => { const s = e.target.closest('.inl')?.dataset.s; if (s) reveal(C.find(c => c.s === s)); });
 
@@ -166,7 +166,7 @@ const shareCoin = c => { tweet(t('share.coin', { coin: c.s, oi: money(c.oi), mc:
 function select(c, scroll, user) {
   if (!c) return; sel = c; kick(); const u = new URL(location); u.searchParams.set('c', c.s); history.replaceState(null, '', u);
   const p = $('#panel'); p.dataset.z = c.zone;
-  p.innerHTML = `<div class="row"><div class="coin">${esc(c.s)}<small>${esc(c.n === c.s ? '24-hour view' : c.n)}</small></div><div class="price"><span data-f="px"></span><small data-f="chg"></small></div></div>
+  p.innerHTML = `<div class="row"><div class="coin">${logo(c)}<span>${esc(c.s)}<small>${esc(c.n === c.s ? '24-hour view' : c.n)}</small></span></div><div class="price"><span data-f="px"></span><small data-f="chg"></small></div></div>
   <div><div class="ratio"><span data-f="r" style="all:unset"></span><span data-f="z"></span></div><div class="scale" role="img" aria-label="Position on the scale from calm to crowded"><i class="z0"></i><i class="z1"></i><i class="z2"></i><em style="--at:0%"></em></div><div class="ticks"><span>0</span><span>0.25x</span><span>0.8x</span></div></div>
   <div><p class="say" data-f="a"></p><p class="say" data-f="b"></p></div><div id="charts"><div class="chart"><span>Price, 48h</span><div class="skel" style="height:30px"></div></div><div class="chart"><span>Positions, 48h</span><div class="skel" style="height:30px"></div></div></div>
   <div class="crowd" id="crowd"></div>${c.alt ? `<p class="note-mc">Market cap is disputed: CoinMarketCap says ${money(c.mc)}, CoinGecko says ${money(c.alt * c.px)}. On CoinGecko's figure this would read ${ratio(c.oi / (c.alt * c.px))}.</p>` : ''}
@@ -214,31 +214,77 @@ $('#hot').addEventListener('click', e => { const s = e.target.closest('button')?
 $('#shotSave').onclick = () => card(sel); $('#shotPost').onclick = () => shareCoin(sel);
 $('#shotLink').onclick = async () => { try { await navigator.clipboard.writeText(`${URL_}?c=${sel.s}`); toast(t('copied')); emit('share'); } catch { toast(`${URL_}?c=${sel.s}`); } };
 
-/* ---------- leverage test ---------- */
-const LEV = [2, 3, 5, 7, 10, 15, 20, 25, 30, 40, 50, 75, 100, 125]; let dir = 1, wiped = -1; const lev = $('#lev'); lev.max = LEV.length - 1; lev.value = 6;
-const hit = (c, L) => (dir > 0 ? (c.op - c.lo) : (c.hi - c.op)) / c.op >= 1 / L;
-function tiles() {
-  const box = $('#tiles'); if (box.childElementCount !== C.length) box.innerHTML = C.map((c, i) => `<span class="tile" style="--t:${(i * 37 % 13) - 6}deg">${esc(c.s.slice(0, 7))}</span>`).join('');
-  const L = LEV[lev.value]; let n = 0; C.forEach((c, i) => { const o = hit(c, L); n += o; box.children[i].classList.toggle('out', o); });
-  lev.style.setProperty('--f', lev.value / lev.max); $('#levOut').textContent = L + 'x'; lev.setAttribute('aria-valuetext', L + 'x'); $('#score').innerHTML = t(n ? 'lev.some' : 'lev.none', { n, total: C.length }); wiped = n; return n;
+/* ---------- the survival run: every coin gets a trade, and the last 24 hours play back ---------- */
+const LEV = [2, 3, 5, 7, 10, 15, 20, 25, 30, 40, 50, 75, 100, 125], lev = $('#lev'), hourEl = $('#hour'), picks = []; lev.max = LEV.length - 1; lev.value = 6;
+let dir = 1, hr = still.matches ? 24 : 0, playing = false, ran = false, runId = 0, kT = 0, kBusy = null, sayT = 0;
+// How far price had moved against the trade by hour h. Without hourly candles, a smooth stand-in from the 24h range.
+const adv = (c, h) => c.k ? (dir > 0 ? c.k.dn : c.k.up)[h] : (dir > 0 ? c.op - c.lo : c.hi - c.op) / c.op * (h / 24) ** .7;
+const outAt = (c, L) => { for (let h = 1; h <= 24; h++) if (adv(c, h) >= 1 / L) return h; return 0; };
+const maxLev = c => clamp(Math.ceil(1 / Math.max(adv(c, 24), 1e-9)) - 1, 1, 125);
+function tiles() { // also runs on every data refresh, so it only ever repaints the hour the clock is on
+  const box = $('#tiles'), L = LEV[lev.value];
+  if (box.childElementCount !== C.length) box.innerHTML = C.map((c, i) => `<button type="button" class="tile" data-i="${i}" aria-label="${esc(c.s)}" aria-pressed="false" tabindex="${i ? -1 : 0}" data-cur="Back" style="--t:${(i * 37 % 13) - 6}deg;--d:${i * 53 % 230}ms">${logo(c)}<span>${esc(c.s.slice(0, 8))}</span></button>`).join('');
+  let n = 0; C.forEach((c, i) => {
+    c.oh = outAt(c, L); const o = !!c.oh && c.oh <= hr, e = box.children[i], mine = picks.includes(c); n += o;
+    if (e.classList.contains('out') !== o) { e.classList.toggle('out', o); if (o && playing && mine) { const r = e.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, 18); buzz([20, 30, 20]); } }
+    e.setAttribute('aria-pressed', mine);
+  });
+  lev.style.setProperty('--f', lev.value / lev.max); $('#levOut').textContent = L + 'x'; lev.setAttribute('aria-valuetext', L + 'x');
+  const hl = t('lev.hour', { h: hr }); hourEl.value = hr; hourEl.style.setProperty('--f', hr / 24); hourEl.setAttribute('aria-valuetext', hl); $('#hourLab').textContent = hl;
+  $('#countN').textContent = C.length - n; $('#countOf').textContent = t('lev.count', { total: C.length }); $('#count').style.setProperty('--k', (1 - n / C.length).toFixed(3));
+  $('#score').innerHTML = hr < 24 ? '' : t(n ? 'lev.some' : 'lev.none', { n, total: C.length }); if (!sayT) pickSay(); return n;
 }
-lev.addEventListener('input', () => { const was = wiped, n = tiles(), o = $('#levOut'); o.classList.remove('bump'); void o.offsetWidth; o.classList.add('bump'); if (n !== was) buzz(8); emit('lev', { n }); });
-$('#side').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; press($('#side'), b); dir = +b.dataset.d; emit('lev', { n: tiles() }); });
-$('#shareLev').onclick = () => { tweet(t('share.lev', { lev: LEV[lev.value], side: dir > 0 ? 'long' : 'short', total: C.length, n: tiles(), url: URL_ + '#survive' })); emit('share'); };
+function pickSay() {
+  sayT = 0; $('#picks').textContent = !picks.length ? t('lev.pick.none') : hr < 24 ? t('lev.pick.some', { coins: picks.map(c => '$' + c.s).join(', ') })
+    : t('lev.picks', { list: picks.map(c => t(!c.oh ? 'lev.pick.ok' : c.k ? 'lev.pick.out' : 'lev.pick.out.untimed', { coin: '$' + c.s, h: c.oh })).join(', ') });
+}
+function tileSay(c) { // after a run, every coin tells you how it went
+  if (hr < 24 || playing || !c) return; clearTimeout(sayT); sayT = setTimeout(pickSay, 3600);
+  $('#picks').textContent = t(!c.oh ? 'lev.tile.ok' : c.k ? 'lev.tile.out' : 'lev.tile.out.untimed', { coin: '$' + c.s, h: c.oh, max: maxLev(c) });
+}
+const loadK = () => kBusy || (Date.now() - kT < 9e5 ? Promise.resolve() : kBusy = D.loadKlines(C).then(() => { kT = Date.now(); }, () => {}).finally(() => { kBusy = null; if (!playing) tiles(); }));
+function halt() { runId++; playing = false; ran = true; $('#tiles').classList.remove('live'); const b = $('#run'); b.disabled = false; b.textContent = t('lev.run.again'); }
+async function run(auto) {
+  if (playing) return; const id = ++runId, b = $('#run'); playing = true; ran = true; b.disabled = true; b.textContent = t('lev.run.on'); clearTimeout(sayT); sayT = 0;
+  await Promise.race([loadK(), new Promise(r => setTimeout(r, 2500))]); if (id !== runId) return;
+  const done = () => { if (id !== runId) return; halt(); hr = 24; const n = tiles(); if (!auto) emit('lev', { n }), emit('run', { k: picks.length, ok: picks.filter(c => !c.oh).length, L: LEV[lev.value] }); };
+  if (still.matches) return done();
+  hr = 0; tiles(); $('#tiles').classList.add('live'); const t0 = performance.now();
+  requestAnimationFrame(function step(now) { if (id !== runId) return; const h = Math.min(24, Math.floor((now - t0) / 270)); if (h !== hr) { hr = h; tiles(); } h < 24 ? requestAnimationFrame(step) : setTimeout(done, 450); });
+}
+lev.addEventListener('input', () => { halt(); hr = 24; const n = tiles(), o = $('#levOut'); o.classList.remove('bump'); void o.offsetWidth; o.classList.add('bump'); buzz(6); emit('lev', { n }); });
+$('#side').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; halt(); press($('#side'), b); dir = +b.dataset.d; hr = 24; emit('lev', { n: tiles() }); });
+hourEl.addEventListener('input', () => { halt(); hr = +hourEl.value; tiles(); });
+$('#run').onclick = () => run(false);
+$('#tiles').addEventListener('click', e => { const b = e.target.closest('.tile'); if (!b) return; const c = C[b.dataset.i], i = picks.indexOf(c); if (i >= 0) picks.splice(i, 1); else { picks.push(c); if (picks.length > 3) picks.shift(); } buzz(8); clearTimeout(sayT); sayT = 0; tiles(); });
+$('#tiles').addEventListener('pointerover', e => { if (e.pointerType !== 'touch') tileSay(C[e.target.closest('.tile')?.dataset.i]); });
+$('#tiles').addEventListener('focusin', e => tileSay(C[e.target.closest('.tile')?.dataset.i]));
+$('#tiles').addEventListener('pointerleave', () => { if (sayT) { clearTimeout(sayT); pickSay(); } });
+$('#tiles').addEventListener('keydown', e => { // one tab stop for the grid, arrows move inside it
+  const all = $$('#tiles .tile'), i = all.indexOf(document.activeElement), cols = Math.max(1, Math.round(($('#tiles').clientWidth + 7) / (all[0].offsetWidth + 7))), d = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: cols, ArrowUp: -cols, Home: -1e3, End: 1e3 }[e.key];
+  if (!d || i < 0) return; e.preventDefault(); const n = all[clamp(i + d, 0, all.length - 1)]; all[i].tabIndex = -1; n.tabIndex = 0; n.focus();
+});
+new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); loadK(); } }, { rootMargin: '1400px' }).observe($('#survive'));
+new IntersectionObserver((e, o) => { if (e[0].isIntersecting && C.length) { o.disconnect(); if (!ran) run(true); } }, { threshold: .15 }).observe($('#tiles'));
+$('#shareLev').onclick = () => { tweet(t('share.lev', { lev: LEV[lev.value], side: dir > 0 ? 'long' : 'short', total: C.length, n: C.filter(c => c.oh).length, url: URL_ + '#survive' })); emit('share'); };
 
 /* ---------- the duel: three lives, a timer, a streak multiplier ---------- */
 let pair = [], G = null, gT = 0, best = +store.get('bnb-radar-best-score') || 0;
 const mult = () => Math.min(4, 1 + (G.run / 3 | 0)), say = m => $('#gmsg').textContent = m;
-function ghud() { $$('#lives i').forEach((e, i) => e.classList.toggle('gone', i >= G.lives)); $('#lives').setAttribute('aria-label', `${G.lives} ${G.lives === 1 ? 'life' : 'lives'} left`); $('#gscore').textContent = G.score; $('#gmult').textContent = 'x' + mult(); $('#gmult').classList.toggle('hot', mult() > 1); }
+function ghud() { $$('#gpips i').forEach((e, i) => e.classList.toggle('on', mult() >= 4 || i < G.run % 3)); $('#gbest').textContent = best ? t('game.best', { best }) : ''; $$('#lives i').forEach((e, i) => e.classList.toggle('gone', i >= G.lives)); $('#lives').setAttribute('aria-label', `${G.lives} ${G.lives === 1 ? 'life' : 'lives'} left`); $('#gscore').textContent = G.score; $('#gmult').textContent = 'x' + mult(); $('#gmult').classList.toggle('hot', mult() > 1); }
 function newGame() { G = { lives: 3, score: 0, run: 0, n: 0 }; newDuel(); say(t(best ? 'game.start.best' : 'game.start', { best })); }
 function newDuel() {
   const ok = C.filter(c => !c.alt), tight = G.n > 13 ? 1.15 : G.n > 5 ? 1.3 : 1.8; let a, b, n = 0; do { a = ok[Math.random() * ok.length | 0]; b = ok[Math.random() * ok.length | 0]; n++; } while (n < 400 && (a === b || Math.max(a.r / b.r, b.r / a.r) < tight || pair.includes(a) || pair.includes(b)));
-  pair = [a, b]; $('#duel').innerHTML = pair.map((c, i) => `<button type="button" class="card pop" data-i="${i}" data-tilt data-cur="Pick" style="--i:${i}"><strong>${esc(c.s)}</strong><span class="ans"></span><span class="mcap">${money(c.mc)} market cap<br>${pct(c.chg)} today</span></button>`).join(''); $('#gact').innerHTML = '';
-  ghud(); gT = performance.now(); const ti = $('#gtime'); ti.className = ''; void ti.offsetWidth; ti.className = 'run';
+  pair = [a, b]; $('#duel').innerHTML = pair.map((c, i) => `<button type="button" class="card pop" data-i="${i}" data-tilt data-cur="Pick" style="--i:${i}"><span class="wm" aria-hidden="true"><img src="logos/${encodeURIComponent(c.s)}.webp" alt="" loading="lazy"></span><span class="who">${logo(c)}<span><strong>${esc(c.s)}</strong><small>${esc(c.n === c.s ? '' : c.n)}</small></span></span><span class="ans"><span class="mask" aria-hidden="true">?.??x</span></span><span class="facts"><span><small>Market cap</small><b data-f="mc">${money(c.mc)}</b></span><span><small>Today</small><b data-f="chg" class="${c.chg >= 0 ? 'up' : 'down'}">${pct(c.chg)}</b></span></span></button>`)
+    .join('<span class="vs" aria-hidden="true"><svg viewBox="0 0 68 68"><circle class="trk" cx="34" cy="34" r="31"/><circle class="arc" id="gtime" cx="34" cy="34" r="31" pathLength="100"/></svg><b>VS</b></span>');
+  $('#gact').innerHTML = ''; $('#gwhy').textContent = ''; ghud(); gT = performance.now();
 }
+// the cards are dealt once, so their figures are topped up whenever fresh numbers land
+function duelFacts() { $$('#duel .card').forEach((x, j) => { const c = pair[j], m = $('[data-f=mc]', x), g = $('[data-f=chg]', x); if (!c || !m) return; m.textContent = money(c.mc); g.textContent = pct(c.chg); g.className = c.chg >= 0 ? 'up' : 'down'; }); }
 $('#duel').addEventListener('click', e => {
-  const b = e.target.closest('.card'); if (!b || b.disabled) return; const i = +b.dataset.i, right = pair[i].r > pair[1 - i].r, cs = $$('#duel .card'), r = b.getBoundingClientRect(); $('#gtime').classList.add('hold'); G.n++;
-  cs.forEach((x, j) => { x.disabled = true; x.classList.add('done'); x.style.setProperty('--tx', '0deg'); x.style.setProperty('--ty', '0deg'); $('.ans', x).innerHTML = `<span class="pop">${ratio(pair[j].r)}<small>${ZN[pair[j].zone].toLowerCase()}</small></span>`; }); b.classList.add(right ? 'win' : 'lose'); if (!right) cs[1 - i].classList.add('win');
+  const b = e.target.closest('.card'); if (!b || b.disabled) return; const i = +b.dataset.i, right = pair[i].r > pair[1 - i].r, top = right ? i : 1 - i, cs = $$('#duel .card'), r = b.getBoundingClientRect(); $('#gtime').classList.add('hold'); G.n++; duelFacts();
+  cs.forEach((x, j) => { x.disabled = true; x.classList.add('done'); x.style.setProperty('--tx', '0deg'); x.style.setProperty('--ty', '0deg'); $('.ans', x).innerHTML = `<span class="pop">${ratio(pair[j].r)}<small>${ZN[pair[j].zone].toLowerCase()}</small>${j === top ? `<span class="tag">${t('game.tag')}</span>` : ''}</span><span class="gbar z${pair[j].zone}" style="--at:${pos(pair[j].r).toFixed(1)}"><i></i></span>`; });
+  $('#gwhy').textContent = t('game.why', { coin: pair[top].s, oi: money(pair[top].oi), mc: money(pair[top].mc), other: pair[1 - top].s, oi2: money(pair[1 - top].oi), mc2: money(pair[1 - top].mc) }); b.classList.add(right ? 'win' : 'lose'); if (!right) cs[1 - i].classList.add('win');
   let pts = 0;
   if (right) { pts = 10 * mult() + Math.max(0, Math.round(5 * (1 - (performance.now() - gT) / 8000))); G.run++; G.score += pts; floater('+' + pts, r.left + r.width / 2, r.top + 30); buzz(12); if (G.run % 3 === 0) burst(r.left + r.width / 2, r.top + r.height / 2, 24); say(t('game.right', { pts, run: G.run })); }
   else { G.lives--; G.run = 0; buzz([30, 40, 30]); if (G.lives > 0) say(t(G.lives === 1 ? 'game.wrong.last' : 'game.wrong', { lives: `${G.lives} lives` })); }
@@ -253,7 +299,7 @@ $('#duel').addEventListener('click', e => {
 let key = 'r', down = true, all = false;
 function rows() {
   const l = [...C].sort((a, b) => (key === 's' ? a.s.localeCompare(b.s) : (a[key] ?? -1e9) - (b[key] ?? -1e9)) * (down ? -1 : 1)), v = all ? l : l.slice(0, 15);
-  $('#rows').innerHTML = v.map(c => `<tr data-s="${esc(c.s)}" data-cur="Open"><td><button type="button">${esc(c.s)}</button>${c.n !== c.s ? `<small>${esc(c.n.slice(0, 22))}</small>` : ''}</td><td>${unit(c)}</td><td class="${c.chg >= 0 ? 'up' : 'down'}">${pct(c.chg)}</td><td><span class="heat"><span><i class="z${c.zone}" style="--w:${clamp(pos(c.r) / 100, .02, 1)}"></i></span>${ratio(c.r)}</span></td><td>${money(c.oi)}</td><td>${money(c.mc)}${c.alt ? ' <abbr title="Sources disagree on this market cap">*</abbr>' : ''}</td><td>${pct(c.oic)}</td><td>${c.fund == null ? 'n/a' : pct(c.fund, 3)}</td></tr>`).join('');
+  $('#rows').innerHTML = v.map(c => `<tr data-s="${esc(c.s)}" data-cur="Open"><td>${logo(c)}<button type="button">${esc(c.s)}</button>${c.n !== c.s ? `<small>${esc(c.n.slice(0, 22))}</small>` : ''}</td><td>${unit(c)}</td><td class="${c.chg >= 0 ? 'up' : 'down'}">${pct(c.chg)}</td><td><span class="heat"><span><i class="z${c.zone}" style="--w:${clamp(pos(c.r) / 100, .02, 1)}"></i></span>${ratio(c.r)}</span></td><td>${money(c.oi)}</td><td>${money(c.mc)}${c.alt ? ' <abbr title="Sources disagree on this market cap">*</abbr>' : ''}</td><td>${pct(c.oic)}</td><td>${c.fund == null ? 'n/a' : pct(c.fund, 3)}</td></tr>`).join('');
   $$('th').forEach(h => { const k = $('button', h).dataset.k; k === key ? h.setAttribute('aria-sort', down ? 'descending' : 'ascending') : h.removeAttribute('aria-sort'); }); $('#more').textContent = all ? 'Show fewer' : `Show all ${C.length} coins`;
 }
 $('thead').addEventListener('click', e => { const k = e.target.closest('button')?.dataset.k; if (!k) return; if (k === key) down = !down; else { key = k; down = k !== 's'; } rows(); });
